@@ -1,0 +1,846 @@
+{
+  "nextContractNumber": 16,
+  "nextReportNumber": 9,
+  "nextApplicationNumber": 9,
+  "contracts": {
+    "1": {
+      "id": "1",
+      "type": "Металлургия",
+      "userId": "323833817175556106",
+      "messageId": "1522635577558565046",
+      "status": "started",
+      "startedAt": "2026-07-03T16:10:09.690Z",
+      "updatedAt": "2026-07-03T16:10:10.303Z"
+    },
+    "2": {
+      "id": "2",
+      "type": "Металлургия",
+      "userId": "323833817175556106",
+      "participants": [
+        "323833817175556106"
+      ],
+      "messageId": "1522637939928989921",
+      "status": "started",
+      "startedAt": "2026-07-03T16:19:32.903Z",
+      "channelId": "1522635482033422437",
+      "updatedAt": "2026-07-03T16:19:33.542Z"
+    },
+    "3": {
+      "id": "3",
+      "type": "Металлургия",
+      "userId": "332855033228165120",
+      "participants": [
+        "332855033228165120",
+        "323833817175556106",
+        "412560048066265088"
+      ],
+      "messageId": "1522640962394783898",
+      "status": "started",
+      "startedAt": "2026-07-03T16:31:33.532Z",
+      "channelId": "1522635482033422437",
+      "updatedAt": "2026-07-03T16:31:41.909Z"
+    },
+    "4": {
+      "id": "4",
+      "type": "Металлургия",
+      "userId": "412560048066265088",
+      "participants": [
+        "412560048066265088",
+        "332855033228165120"
+      ],
+      "messageId": "1522641135670005843",
+      "status": "started",
+      "startedAt": "2026-07-03T16:32:14.850Z",
+      "channelId": "1522635482033422437",
+      "updatedAt": "2026-07-03T16:32:17.923Z"
+    },
+    "5": {
+      "id": "5",
+      "type": "Металлургия",
+      "userId": "323833817175556106",
+      "participants": [
+        "323833817175556106",
+        "332855033228165120",
+        "412560048066265088"
+      ],
+      "messageId": "1522642288914727154",
+      "status": "started",
+      "startedAt": "2026-07-03T16:36:49.770Z",
+      "channelId": "1522635482033422437",
+      "updatedAt": "2026-07-03T16:37:16.577Z"
+    },
+    "6": {
+      "id": "6",
+      "type": "Металлургия",
+      "userId": "323833817175556106",
+      "participants": [
+        "323833817175556106",
+        "332855033228165120",
+        "412560048066265088"
+      ],
+      "messageId": "1522643098046435341",
+      "status": "started",
+      "startedAt": "2026-07-03T16:40:02.711Z",
+      "channelId": "1522635482033422437",
+      "updatedAt": "2026-07-03T16:40:07.794Z"
+    },
+    "7": {
+      "id": "7",
+      "type": "Металлургия",
+      "userId": "323833817175556106",
+      "participants": [
+        "323833817175556106",
+        "412560048066265088",
+        "332855033228165120"
+      ],
+      "messageId": "1522643624867795069",
+      "status": "started",
+      "startedAt": "2026-07-03T16:42:08.355Z",
+      "channelId": "1522635482033422437",
+      "updatedAt": "2026-07-03T16:42:19.559Z"
+    },
+    "8": {
+      "id": "8",
+      "type": "Металлургия",
+      "userId": "323833817175556106",
+      "participants": [
+        "323833817175556106",
+        "332855033228165120",
+        "412560048066265088"
+      ],
+      "messageId": "1522645040936255519",
+      "status": "reported",
+      "startedAt": "2026-07-03T16:47:45.898Z",
+      "channelId": "1522635482033422437",
+      "updatedAt": "2026-07-03T16:48:42.812Z",
+      "reportedBy": "323833817175556106",
+      "reportId": "1",
+      "acceptedBy": "323833817175556106",
+      "reportedAt": "2026-07-03T16:48:42.811Z"
+    },
+    "9": {
+      "id": "9",
+      "type": "Металлургия",
+      "userId": "323833817175556106",
+      "participants": [
+        "323833817175556106",
+        "412560048066265088",
+        "332855033228165120"
+      ],
+      "reportSubmissions": {
+        "323833817175556106": {
+          "userId": "323833817175556106",
+          "channelId": "1522635482033422437",
+          "messageId": "1522646766753943605",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522646766640435300/image.png?ex=6a493ace&is=6a47e94e&hm=d31618cbdadbe03294500c04dc38eac6f4a1f5b5b7a72c19ee34192fb44df031&",
+          "createdAt": "2026-07-03T16:54:38.115Z"
+        },
+        "332855033228165120": {
+          "userId": "332855033228165120",
+          "channelId": "1522635482033422437",
+          "messageId": "1522646795597905920",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522646795258298428/image_2021_06_05T10_42_56_204Z.png?ex=6a493ad5&is=6a47e955&hm=e0f421c18c3da02a53d2e3a18619ccb083673109304af1240ac9613c358f9de1&",
+          "createdAt": "2026-07-03T16:54:44.815Z"
+        },
+        "412560048066265088": {
+          "userId": "412560048066265088",
+          "channelId": "1522635482033422437",
+          "messageId": "1522646910580822169",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522646910241079427/image.png?ex=6a493af0&is=6a47e970&hm=cf31f1ba13a73f6326bed30b12dde1fe720235439c5897206b722a870ff33709&",
+          "createdAt": "2026-07-03T16:55:12.233Z"
+        }
+      },
+      "messageId": "1522646677578580131",
+      "status": "pending_report",
+      "startedAt": "2026-07-03T16:54:16.066Z",
+      "channelId": "1522635482033422437",
+      "updatedAt": "2026-07-03T16:57:51.482Z",
+      "reportedBy": [
+        "323833817175556106",
+        "412560048066265088",
+        "332855033228165120"
+      ],
+      "reportId": "2"
+    },
+    "10": {
+      "id": "10",
+      "type": "Металлургия",
+      "userId": "323833817175556106",
+      "participants": [
+        "323833817175556106",
+        "332855033228165120",
+        "412560048066265088"
+      ],
+      "reportSubmissions": {
+        "412560048066265088": {
+          "userId": "412560048066265088",
+          "channelId": "1522635482033422437",
+          "messageId": "1522648059329253416",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522648059052556409/image.png?ex=6a493c02&is=6a47ea82&hm=bf070fac286a640d10784b5a1f162d1f575df745da0fb8e7adcc5245e451a59e&",
+          "createdAt": "2026-07-03T16:59:46.181Z"
+        },
+        "323833817175556106": {
+          "userId": "323833817175556106",
+          "channelId": "1522635482033422437",
+          "messageId": "1522648060260388956",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522648059690090697/image.png?ex=6a493c02&is=6a47ea82&hm=bc07b91465ae0bd03747d9efe739c7f9c62ec7a1a04fdda88ce259afef3968e8&",
+          "createdAt": "2026-07-03T16:59:46.610Z"
+        },
+        "332855033228165120": {
+          "userId": "332855033228165120",
+          "channelId": "1522635482033422437",
+          "messageId": "1522648101595386017",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522648101284876389/iXgVmV4Fehg.jpg?ex=6a493c0c&is=6a47ea8c&hm=0581bae8654f04509d01342a833c4a6e539497b6541e6403bcc6f427c41fb386&",
+          "createdAt": "2026-07-03T16:59:56.281Z"
+        }
+      },
+      "messageId": "1522647979217911931",
+      "status": "reported",
+      "startedAt": "2026-07-03T16:59:26.435Z",
+      "channelId": "1522635482033422437",
+      "updatedAt": "2026-07-03T17:00:19.946Z",
+      "reportedBy": [
+        "323833817175556106",
+        "332855033228165120",
+        "412560048066265088"
+      ],
+      "reportId": "3",
+      "acceptedBy": "323833817175556106",
+      "reportedAt": "2026-07-03T17:00:19.945Z"
+    },
+    "11": {
+      "id": "11",
+      "type": "Металлургия",
+      "userId": "323833817175556106",
+      "participants": [
+        "323833817175556106",
+        "332855033228165120",
+        "412560048066265088"
+      ],
+      "reportSubmissions": {
+        "323833817175556106": {
+          "userId": "323833817175556106",
+          "channelId": "1522635482033422437",
+          "messageId": "1522649057099780156",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522649056717967431/image.png?ex=6a493cf0&is=6a47eb70&hm=8d9d506634364ffe8bd3de61fe1a73ce49d585ddf6e692ef973bc92ed2c84d0c&",
+          "createdAt": "2026-07-03T17:03:44.088Z"
+        },
+        "332855033228165120": {
+          "userId": "332855033228165120",
+          "channelId": "1522635482033422437",
+          "messageId": "1522649068096978954",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522649067799318710/image_2021_06_05T10_42_56_204Z.png?ex=6a493cf3&is=6a47eb73&hm=5f7f9fc72f78dc733630a58baf51b226f9bb062a248884df5fdfce74a28d1fa6&",
+          "createdAt": "2026-07-03T17:03:46.617Z"
+        },
+        "412560048066265088": {
+          "userId": "412560048066265088",
+          "channelId": "1522635482033422437",
+          "messageId": "1522649072064925897",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522649064104132719/image.png?ex=6a493cf2&is=6a47eb72&hm=5412f73ee2c16a8e3453f56440d322557668c19bdeeec5c8ac16aa2e7ed7ae04&",
+          "createdAt": "2026-07-03T17:03:47.696Z"
+        }
+      },
+      "messageId": "1522648978330746903",
+      "status": "reported",
+      "startedAt": "2026-07-03T17:03:24.698Z",
+      "channelId": "1522635482033422437",
+      "updatedAt": "2026-07-03T17:03:53.846Z",
+      "cleanupMessages": [
+        {
+          "channelId": "1522635482033422437",
+          "messageId": "1522649062342524938",
+          "createdAt": "2026-07-03T17:03:45.335Z"
+        },
+        {
+          "channelId": "1522635482033422437",
+          "messageId": "1522649070789984398",
+          "createdAt": "2026-07-03T17:03:47.363Z"
+        },
+        {
+          "channelId": "1522635482033422437",
+          "messageId": "1522649078633205790",
+          "createdAt": "2026-07-03T17:03:49.193Z"
+        }
+      ],
+      "reportedBy": [
+        "323833817175556106",
+        "332855033228165120",
+        "412560048066265088"
+      ],
+      "reportId": "4",
+      "acceptedBy": "323833817175556106",
+      "reportedAt": "2026-07-03T17:03:53.845Z"
+    },
+    "12": {
+      "id": "12",
+      "type": "Металлургия",
+      "userId": "323833817175556106",
+      "participants": [
+        "323833817175556106",
+        "332855033228165120",
+        "412560048066265088"
+      ],
+      "reportSubmissions": {
+        "323833817175556106": {
+          "userId": "323833817175556106",
+          "channelId": "1522635482033422437",
+          "messageId": "1522651585551929517",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522651585472364744/image.png?ex=6a493f4b&is=6a47edcb&hm=221490047e404e745a5e755c628120ad27e50cafd31719b2ff2708380c1efe76&",
+          "createdAt": "2026-07-03T17:13:46.986Z"
+        },
+        "412560048066265088": {
+          "userId": "412560048066265088",
+          "channelId": "1522635482033422437",
+          "messageId": "1522651597274874098",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522651596889264230/image.png?ex=6a493f4e&is=6a47edce&hm=e28cdea30447652418de8b9269ab5aaa718c1af3dd40968fdb93bff29b2e2a42&",
+          "createdAt": "2026-07-03T17:13:49.667Z"
+        },
+        "332855033228165120": {
+          "userId": "332855033228165120",
+          "channelId": "1522635482033422437",
+          "messageId": "1522651608184258560",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522651607890923791/IMG_4662.png?ex=6a493f50&is=6a47edd0&hm=3c20fd0fb48de67b6ef9ea776c6cdfd25b9a16d10a481cce514da63c41226aa3&",
+          "createdAt": "2026-07-03T17:13:52.288Z"
+        }
+      },
+      "messageId": "1522651535799222454",
+      "status": "reported",
+      "startedAt": "2026-07-03T17:13:34.327Z",
+      "channelId": "1522635482033422437",
+      "updatedAt": "2026-07-03T17:16:07.188Z",
+      "cleanupMessages": [
+        {
+          "channelId": "1522635482033422437",
+          "messageId": "1522651591008845976",
+          "createdAt": "2026-07-03T17:13:48.232Z"
+        },
+        {
+          "channelId": "1522635482033422437",
+          "messageId": "1522651600936632320",
+          "createdAt": "2026-07-03T17:13:50.574Z"
+        },
+        {
+          "channelId": "1522635482033422437",
+          "messageId": "1522651614270197762",
+          "createdAt": "2026-07-03T17:13:53.818Z"
+        }
+      ],
+      "reportedBy": [
+        "323833817175556106",
+        "332855033228165120",
+        "412560048066265088"
+      ],
+      "reportId": "5",
+      "acceptedBy": "323833817175556106",
+      "reportedAt": "2026-07-03T17:16:07.186Z"
+    },
+    "13": {
+      "id": "13",
+      "type": "Металлургия",
+      "userId": "323833817175556106",
+      "participants": [
+        "323833817175556106",
+        "332855033228165120",
+        "412560048066265088"
+      ],
+      "reportSubmissions": {
+        "323833817175556106": {
+          "userId": "323833817175556106",
+          "channelId": "1522635482033422437",
+          "messageId": "1522652529152757900",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522652528804757584/image.png?ex=6a49402c&is=6a47eeac&hm=6b905dfe180f6963dbcb0f9331c897a249a13b24d13179e53a93ce988150521a&",
+          "createdAt": "2026-07-03T17:17:31.852Z"
+        },
+        "332855033228165120": {
+          "userId": "332855033228165120",
+          "channelId": "1522635482033422437",
+          "messageId": "1522652537004626181",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522652536673402970/IMG_4662.png?ex=6a49402e&is=6a47eeae&hm=93ecb3f99e7e38d5e6fa4c0254c67f71f28e3bc88b8a64a9927d5da1608da066&",
+          "createdAt": "2026-07-03T17:17:33.704Z"
+        },
+        "412560048066265088": {
+          "userId": "412560048066265088",
+          "channelId": "1522635482033422437",
+          "messageId": "1522652569141248152",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522652568633872535/image.png?ex=6a494035&is=6a47eeb5&hm=58b4a805b3dfffb9c695838b5552fd4f2fbe261d2b126da7a8084365ba2bc336&",
+          "createdAt": "2026-07-03T17:17:41.520Z"
+        }
+      },
+      "messageId": "1522652391290310689",
+      "status": "reported",
+      "startedAt": "2026-07-03T17:16:58.412Z",
+      "channelId": "1522635482033422437",
+      "updatedAt": "2026-07-03T17:17:53.227Z",
+      "cleanupMessages": [
+        {
+          "channelId": "1522635482033422437",
+          "messageId": "1522652534378991796",
+          "createdAt": "2026-07-03T17:17:33.166Z"
+        },
+        {
+          "channelId": "1522635482033422437",
+          "messageId": "1522652540368584805",
+          "createdAt": "2026-07-03T17:17:34.549Z"
+        },
+        {
+          "channelId": "1522635482033422437",
+          "messageId": "1522652576896651314",
+          "createdAt": "2026-07-03T17:17:43.218Z"
+        }
+      ],
+      "reportedBy": [
+        "323833817175556106",
+        "332855033228165120",
+        "412560048066265088"
+      ],
+      "reportId": "6",
+      "acceptedBy": "323833817175556106",
+      "reportedAt": "2026-07-03T17:17:53.226Z"
+    },
+    "14": {
+      "id": "14",
+      "type": "Металлургия",
+      "userId": "323833817175556106",
+      "participants": [
+        "323833817175556106"
+      ],
+      "reportSubmissions": {
+        "323833817175556106": {
+          "userId": "323833817175556106",
+          "channelId": "1522635482033422437",
+          "messageId": "1522882896036237322",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522882895742505060/image.png?ex=6a4a16b8&is=6a48c538&hm=446e54b6391114d9d1f4721100019dde3744779324fa02eff3dce512aa7b42e3&",
+          "createdAt": "2026-07-04T08:32:55.154Z"
+        }
+      },
+      "messageId": "1522882862439993367",
+      "status": "reported",
+      "startedAt": "2026-07-04T08:32:46.496Z",
+      "channelId": "1522635482033422437",
+      "updatedAt": "2026-07-04T08:33:05.783Z",
+      "reportedBy": [
+        "323833817175556106"
+      ],
+      "reportId": "7",
+      "cleanupMessages": [
+        {
+          "channelId": "1522635482033422437",
+          "messageId": "1522882905246797864",
+          "createdAt": "2026-07-04T08:32:57.384Z"
+        }
+      ],
+      "acceptedBy": "323833817175556106",
+      "reportedAt": "2026-07-04T08:33:05.783Z"
+    },
+    "15": {
+      "id": "15",
+      "type": "Металлургия",
+      "userId": "323833817175556106",
+      "participants": [
+        "323833817175556106"
+      ],
+      "reportSubmissions": {
+        "323833817175556106": {
+          "userId": "323833817175556106",
+          "channelId": "1522994208087212042",
+          "messageId": "1522999395602137108",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1522999395174584351/image.png?ex=6a4a8337&is=6a4931b7&hm=3f232d2e4dc530d4be2316e3696b88f7270687d509c8ef4336f481a1973aae76&",
+          "createdAt": "2026-07-04T16:15:50.460Z"
+        }
+      },
+      "messageId": "1522999338714927372",
+      "status": "reported",
+      "startedAt": "2026-07-04T16:15:36.173Z",
+      "channelId": "1522994208087212042",
+      "updatedAt": "2026-07-04T16:15:59.003Z",
+      "reportedBy": [
+        "323833817175556106"
+      ],
+      "reportId": "8",
+      "cleanupMessages": [
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1522999404552917234",
+          "createdAt": "2026-07-04T16:15:52.465Z"
+        }
+      ],
+      "acceptedBy": "323833817175556106",
+      "reportedAt": "2026-07-04T16:15:59.002Z"
+    }
+  },
+  "pendingReports": {},
+  "reports": {
+    "1": {
+      "id": "1",
+      "contractId": "8",
+      "userId": "323833817175556106",
+      "messageId": "1522645129259778209",
+      "sourceChannelId": "1522635482033422437",
+      "attachmentUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522645128911786145/image.png?ex=6a493948&is=6a47e7c8&hm=dd6e1f80880b0493f3618995c97af881b4b5e3da7189ad0acb660e879b41b22f&",
+      "status": "accepted",
+      "createdAt": "2026-07-03T16:48:07.647Z",
+      "reviewedBy": "323833817175556106",
+      "reviewedAt": "2026-07-03T16:48:42.810Z",
+      "updatedAt": "2026-07-03T16:48:42.811Z"
+    },
+    "2": {
+      "id": "2",
+      "contractId": "9",
+      "screenshots": [
+        {
+          "userId": "323833817175556106",
+          "channelId": "1522635482033422437",
+          "messageId": "1522646766753943605",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522646766640435300/image.png?ex=6a493ace&is=6a47e94e&hm=d31618cbdadbe03294500c04dc38eac6f4a1f5b5b7a72c19ee34192fb44df031&",
+          "createdAt": "2026-07-03T16:54:38.115Z"
+        },
+        {
+          "userId": "412560048066265088",
+          "channelId": "1522635482033422437",
+          "messageId": "1522646910580822169",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522646910241079427/image.png?ex=6a493af0&is=6a47e970&hm=cf31f1ba13a73f6326bed30b12dde1fe720235439c5897206b722a870ff33709&",
+          "createdAt": "2026-07-03T16:55:12.233Z"
+        },
+        {
+          "userId": "332855033228165120",
+          "channelId": "1522635482033422437",
+          "messageId": "1522646795597905920",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522646795258298428/image_2021_06_05T10_42_56_204Z.png?ex=6a493ad5&is=6a47e955&hm=e0f421c18c3da02a53d2e3a18619ccb083673109304af1240ac9613c358f9de1&",
+          "createdAt": "2026-07-03T16:54:44.815Z"
+        }
+      ],
+      "status": "pending_review",
+      "createdAt": "2026-07-03T16:57:51.480Z"
+    },
+    "3": {
+      "id": "3",
+      "contractId": "10",
+      "screenshots": [
+        {
+          "userId": "323833817175556106",
+          "channelId": "1522635482033422437",
+          "messageId": "1522648060260388956",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522648059690090697/image.png?ex=6a493c02&is=6a47ea82&hm=bc07b91465ae0bd03747d9efe739c7f9c62ec7a1a04fdda88ce259afef3968e8&",
+          "createdAt": "2026-07-03T16:59:46.610Z"
+        },
+        {
+          "userId": "332855033228165120",
+          "channelId": "1522635482033422437",
+          "messageId": "1522648101595386017",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522648101284876389/iXgVmV4Fehg.jpg?ex=6a493c0c&is=6a47ea8c&hm=0581bae8654f04509d01342a833c4a6e539497b6541e6403bcc6f427c41fb386&",
+          "createdAt": "2026-07-03T16:59:56.281Z"
+        },
+        {
+          "userId": "412560048066265088",
+          "channelId": "1522635482033422437",
+          "messageId": "1522648059329253416",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522648059052556409/image.png?ex=6a493c02&is=6a47ea82&hm=bf070fac286a640d10784b5a1f162d1f575df745da0fb8e7adcc5245e451a59e&",
+          "createdAt": "2026-07-03T16:59:46.181Z"
+        }
+      ],
+      "status": "accepted",
+      "createdAt": "2026-07-03T16:59:56.885Z",
+      "reviewedBy": "323833817175556106",
+      "reviewedAt": "2026-07-03T17:00:19.944Z",
+      "updatedAt": "2026-07-03T17:00:19.945Z"
+    },
+    "4": {
+      "id": "4",
+      "contractId": "11",
+      "screenshots": [
+        {
+          "userId": "323833817175556106",
+          "channelId": "1522635482033422437",
+          "messageId": "1522649057099780156",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522649056717967431/image.png?ex=6a493cf0&is=6a47eb70&hm=8d9d506634364ffe8bd3de61fe1a73ce49d585ddf6e692ef973bc92ed2c84d0c&",
+          "createdAt": "2026-07-03T17:03:44.088Z"
+        },
+        {
+          "userId": "332855033228165120",
+          "channelId": "1522635482033422437",
+          "messageId": "1522649068096978954",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522649067799318710/image_2021_06_05T10_42_56_204Z.png?ex=6a493cf3&is=6a47eb73&hm=5f7f9fc72f78dc733630a58baf51b226f9bb062a248884df5fdfce74a28d1fa6&",
+          "createdAt": "2026-07-03T17:03:46.617Z"
+        },
+        {
+          "userId": "412560048066265088",
+          "channelId": "1522635482033422437",
+          "messageId": "1522649072064925897",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522649064104132719/image.png?ex=6a493cf2&is=6a47eb72&hm=5412f73ee2c16a8e3453f56440d322557668c19bdeeec5c8ac16aa2e7ed7ae04&",
+          "createdAt": "2026-07-03T17:03:47.696Z"
+        }
+      ],
+      "status": "accepted",
+      "createdAt": "2026-07-03T17:03:48.004Z",
+      "reviewedBy": "323833817175556106",
+      "reviewedAt": "2026-07-03T17:03:53.843Z",
+      "updatedAt": "2026-07-03T17:03:53.844Z"
+    },
+    "5": {
+      "id": "5",
+      "contractId": "12",
+      "screenshots": [
+        {
+          "userId": "323833817175556106",
+          "channelId": "1522635482033422437",
+          "messageId": "1522651585551929517",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522651585472364744/image.png?ex=6a493f4b&is=6a47edcb&hm=221490047e404e745a5e755c628120ad27e50cafd31719b2ff2708380c1efe76&",
+          "createdAt": "2026-07-03T17:13:46.986Z"
+        },
+        {
+          "userId": "332855033228165120",
+          "channelId": "1522635482033422437",
+          "messageId": "1522651608184258560",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522651607890923791/IMG_4662.png?ex=6a493f50&is=6a47edd0&hm=3c20fd0fb48de67b6ef9ea776c6cdfd25b9a16d10a481cce514da63c41226aa3&",
+          "createdAt": "2026-07-03T17:13:52.288Z"
+        },
+        {
+          "userId": "412560048066265088",
+          "channelId": "1522635482033422437",
+          "messageId": "1522651597274874098",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522651596889264230/image.png?ex=6a493f4e&is=6a47edce&hm=e28cdea30447652418de8b9269ab5aaa718c1af3dd40968fdb93bff29b2e2a42&",
+          "createdAt": "2026-07-03T17:13:49.667Z"
+        }
+      ],
+      "status": "accepted",
+      "createdAt": "2026-07-03T17:13:52.579Z",
+      "reviewedBy": "323833817175556106",
+      "reviewedAt": "2026-07-03T17:16:07.181Z",
+      "updatedAt": "2026-07-03T17:16:07.184Z"
+    },
+    "6": {
+      "id": "6",
+      "contractId": "13",
+      "screenshots": [
+        {
+          "userId": "323833817175556106",
+          "channelId": "1522635482033422437",
+          "messageId": "1522652529152757900",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522652528804757584/image.png?ex=6a49402c&is=6a47eeac&hm=6b905dfe180f6963dbcb0f9331c897a249a13b24d13179e53a93ce988150521a&",
+          "createdAt": "2026-07-03T17:17:31.852Z"
+        },
+        {
+          "userId": "332855033228165120",
+          "channelId": "1522635482033422437",
+          "messageId": "1522652537004626181",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522652536673402970/IMG_4662.png?ex=6a49402e&is=6a47eeae&hm=93ecb3f99e7e38d5e6fa4c0254c67f71f28e3bc88b8a64a9927d5da1608da066&",
+          "createdAt": "2026-07-03T17:17:33.704Z"
+        },
+        {
+          "userId": "412560048066265088",
+          "channelId": "1522635482033422437",
+          "messageId": "1522652569141248152",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522652568633872535/image.png?ex=6a494035&is=6a47eeb5&hm=58b4a805b3dfffb9c695838b5552fd4f2fbe261d2b126da7a8084365ba2bc336&",
+          "createdAt": "2026-07-03T17:17:41.520Z"
+        }
+      ],
+      "status": "accepted",
+      "createdAt": "2026-07-03T17:17:41.813Z",
+      "reviewedBy": "323833817175556106",
+      "reviewedAt": "2026-07-03T17:17:53.225Z",
+      "updatedAt": "2026-07-03T17:17:53.226Z"
+    },
+    "7": {
+      "id": "7",
+      "contractId": "14",
+      "screenshots": [
+        {
+          "userId": "323833817175556106",
+          "channelId": "1522635482033422437",
+          "messageId": "1522882896036237322",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522635482033422437/1522882895742505060/image.png?ex=6a4a16b8&is=6a48c538&hm=446e54b6391114d9d1f4721100019dde3744779324fa02eff3dce512aa7b42e3&",
+          "createdAt": "2026-07-04T08:32:55.154Z"
+        }
+      ],
+      "status": "accepted",
+      "createdAt": "2026-07-04T08:32:55.772Z",
+      "reviewedBy": "323833817175556106",
+      "reviewedAt": "2026-07-04T08:33:05.781Z",
+      "updatedAt": "2026-07-04T08:33:05.782Z"
+    },
+    "8": {
+      "id": "8",
+      "contractId": "15",
+      "screenshots": [
+        {
+          "userId": "323833817175556106",
+          "channelId": "1522994208087212042",
+          "messageId": "1522999395602137108",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1522999395174584351/image.png?ex=6a4a8337&is=6a4931b7&hm=3f232d2e4dc530d4be2316e3696b88f7270687d509c8ef4336f481a1973aae76&",
+          "createdAt": "2026-07-04T16:15:50.460Z"
+        }
+      ],
+      "status": "accepted",
+      "createdAt": "2026-07-04T16:15:50.774Z",
+      "reviewedBy": "323833817175556106",
+      "reviewedAt": "2026-07-04T16:15:59.000Z",
+      "updatedAt": "2026-07-04T16:15:59.002Z"
+    }
+  },
+  "applications": {
+    "1": {
+      "id": "1",
+      "number": "1",
+      "userId": "323833817175556106",
+      "answers": {
+        "nickname": "231312",
+        "age": "ввфывфы",
+        "online": "выфвыфвфывыфвф",
+        "experience": "выфвыфвфывфы",
+        "reason": "выфвфывфывыфвфы"
+      },
+      "messageId": "1522877314763980912",
+      "status": "closed",
+      "createdAt": "2026-07-04T08:10:43.836Z",
+      "channelId": "1522020763547467806",
+      "updatedAt": "2026-07-04T08:37:02.141Z",
+      "handledBy": "323833817175556106",
+      "closedAt": "2026-07-04T08:37:02.139Z"
+    },
+    "2": {
+      "id": "2",
+      "number": "2",
+      "userId": "323833817175556106",
+      "answers": {
+        "nickname": "dasdas",
+        "age": "ddsadas",
+        "online": "dasdsadasdadasd",
+        "experience": "asdsadsadasdas",
+        "reason": "dsadsadasdasdasd"
+      },
+      "messageId": "1522884043551801364",
+      "status": "accepted",
+      "createdAt": "2026-07-04T08:37:28.033Z",
+      "channelId": "1522020763547467806",
+      "updatedAt": "2026-07-04T08:38:15.067Z",
+      "reviewerId": "323833817175556106",
+      "reviewedAt": "2026-07-04T08:37:58.175Z",
+      "handledBy": "323833817175556106",
+      "closedAt": "2026-07-04T08:38:15.067Z"
+    },
+    "3": {
+      "id": "3",
+      "number": "3",
+      "userId": "332855033228165120",
+      "answers": {
+        "nickname": "Даша",
+        "age": "26",
+        "online": "2-3",
+        "experience": "да есь",
+        "reason": "мяу мяу мяу"
+      },
+      "messageId": "1522907303320486000",
+      "status": "accepted",
+      "createdAt": "2026-07-04T10:09:53.570Z",
+      "channelId": "1522020763547467806",
+      "updatedAt": "2026-07-04T10:10:47.088Z",
+      "reviewerId": "332855033228165120",
+      "reviewedAt": "2026-07-04T10:10:12.972Z",
+      "handledBy": "332855033228165120",
+      "closedAt": "2026-07-04T10:10:47.087Z"
+    },
+    "4": {
+      "id": "4",
+      "number": "4",
+      "userId": "332855033228165120",
+      "answers": {
+        "nickname": "Даша",
+        "age": "мяу мяу",
+        "online": "2-3",
+        "experience": "есьььь",
+        "reason": "мяу мяу мяу"
+      },
+      "messageId": "1522907924215762987",
+      "status": "accepted",
+      "createdAt": "2026-07-04T10:12:21.707Z",
+      "channelId": "1522020763547467806",
+      "updatedAt": "2026-07-04T10:22:58.286Z",
+      "reviewerId": "323833817175556106",
+      "reviewedAt": "2026-07-04T10:12:25.315Z",
+      "handledBy": "323833817175556106",
+      "closedAt": "2026-07-04T10:22:58.285Z"
+    },
+    "5": {
+      "id": "5",
+      "number": "5",
+      "userId": "323833817175556106",
+      "answers": {
+        "nickname": "321312",
+        "age": "321312",
+        "online": "321312",
+        "experience": "321312321321",
+        "reason": "3123121321321312"
+      },
+      "messageId": "1522910667164618825",
+      "status": "closed",
+      "createdAt": "2026-07-04T10:23:15.521Z",
+      "channelId": "1522020763547467806",
+      "updatedAt": "2026-07-04T10:25:03.587Z",
+      "handledBy": "323833817175556106",
+      "closedAt": "2026-07-04T10:25:03.586Z"
+    },
+    "6": {
+      "id": "6",
+      "number": "6",
+      "userId": "332855033228165120",
+      "answers": {
+        "nickname": "даша",
+        "age": "13",
+        "online": "2-3",
+        "experience": "естььььььь",
+        "reason": "киса киса мяу мяу"
+      },
+      "messageId": "1522911630630060073",
+      "status": "rejected",
+      "createdAt": "2026-07-04T10:27:05.205Z",
+      "channelId": "1522020763547467806",
+      "updatedAt": "2026-07-04T10:28:41.254Z",
+      "reviewerId": "323833817175556106",
+      "reviewedAt": "2026-07-04T10:27:14.337Z",
+      "handledBy": "332855033228165120",
+      "closedAt": "2026-07-04T10:28:41.253Z"
+    },
+    "7": {
+      "id": "7",
+      "number": "7",
+      "userId": "412560048066265088",
+      "answers": {
+        "nickname": "фывф",
+        "age": "фывфы",
+        "online": "фывфы",
+        "experience": "фывфы",
+        "reason": "фывффыаывф"
+      },
+      "messageId": "1522911850990403604",
+      "status": "accepted",
+      "createdAt": "2026-07-04T10:27:57.633Z",
+      "channelId": "1522020763547467806",
+      "updatedAt": "2026-07-04T10:28:17.696Z",
+      "reviewerId": "323833817175556106",
+      "reviewedAt": "2026-07-04T10:27:59.984Z",
+      "handledBy": "323833817175556106",
+      "closedAt": "2026-07-04T10:28:17.695Z"
+    },
+    "8": {
+      "id": "8",
+      "number": "8",
+      "userId": "323833817175556106",
+      "answers": {
+        "nickname": "fsdfdsfds",
+        "age": "fdsfdsfdsfds",
+        "online": "fdsfdsfdsfsd",
+        "experience": "fdsfdsfdsfdsf",
+        "reason": "fdsfdsfdsfsd"
+      },
+      "messageId": "1522999238815121588",
+      "status": "accepted",
+      "createdAt": "2026-07-04T16:15:12.008Z",
+      "channelId": "1522993733778538659",
+      "updatedAt": "2026-07-04T16:15:26.987Z",
+      "reviewerId": "323833817175556106",
+      "reviewedAt": "2026-07-04T16:15:23.198Z",
+      "handledBy": "323833817175556106",
+      "closedAt": "2026-07-04T16:15:26.986Z"
+    }
+  }
+}

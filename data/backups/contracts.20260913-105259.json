@@ -1,0 +1,2547 @@
+{
+  "nextContractNumber": 140,
+  "nextReportNumber": 3,
+  "nextApplicationNumber": 16,
+  "nextAnnouncementNumber": 1,
+  "nextPollNumber": 1,
+  "contractTemplates": {
+    "metallurgy": {
+      "key": "metallurgy",
+      "name": "Металлургия",
+      "description": "Контракт активен.\r\n\r\nНажми **Присоединиться**, если помогаешь выполнять контракт.",
+      "participantLimit": 5,
+      "requiredScreenshots": 5,
+      "mentionRoleId": "1507676978634035331",
+      "imageTone": "gold",
+      "imageSubtitle": "Работаем с металлом",
+      "enabled": true
+    },
+    "ship_goods": {
+      "key": "ship_goods",
+      "name": "Товар с корабля",
+      "description": "Контракт активен.\r\n\r\nНажми **Присоединиться**, если помогаешь выполнять контракт.",
+      "participantLimit": 5,
+      "requiredScreenshots": 5,
+      "mentionRoleId": "1507676978634035331",
+      "imageTone": "cyan",
+      "imageSubtitle": "Груз с корабля",
+      "enabled": true
+    }
+  },
+  "contracts": {
+    "125": {
+      "id": "125",
+      "type": "Товар с корабля",
+      "templateKey": "ship_goods",
+      "participantLimit": 5,
+      "requiredScreenshots": 5,
+      "imageTone": "cyan",
+      "imageSubtitle": "Груз с корабля",
+      "userId": "1276772572846887026",
+      "participants": [
+        "1276772572846887026",
+        "786291648702185562",
+        "1394588811861692446",
+        "756540937102164099",
+        "332855033228165120"
+      ],
+      "reportSubmissions": {},
+      "messageId": "1545462547828965406",
+      "cardImage": true,
+      "status": "cancelled",
+      "startedAt": "2026-09-04T15:55:40.604Z",
+      "channelId": "1522994208087212042",
+      "updatedAt": "2026-09-12T13:58:46.021Z",
+      "cleanupMessages": [
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1545473301860851735",
+          "createdAt": "2026-09-04T16:38:27.983Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1545482401625677864",
+          "createdAt": "2026-09-04T17:14:37.798Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1545512895159341108",
+          "createdAt": "2026-09-04T19:15:47.712Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1545512943335120998",
+          "createdAt": "2026-09-04T19:15:59.092Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1545778418258284595",
+          "createdAt": "2026-09-05T12:50:53.282Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1545778703710290040",
+          "createdAt": "2026-09-05T12:52:01.255Z"
+        }
+      ],
+      "reportedBy": null,
+      "reportId": null,
+      "acceptedBy": "323833817175556106",
+      "reportedAt": "2026-09-05T12:52:15.347Z",
+      "closedReason": "Автоматически закрыт: сообщение контракта не найдено.",
+      "closedAt": "2026-09-12T13:58:46.018Z"
+    },
+    "126": {
+      "id": "126",
+      "type": "Товар с корабля",
+      "templateKey": "ship_goods",
+      "participantLimit": 5,
+      "requiredScreenshots": 5,
+      "imageTone": "cyan",
+      "imageSubtitle": "Груз с корабля",
+      "userId": "332855033228165120",
+      "participants": [
+        "332855033228165120",
+        "323833817175556106",
+        "412560048066265088",
+        "1276772572846887026",
+        "786291648702185562"
+      ],
+      "reportSubmissions": {},
+      "messageId": "1546154949312778270",
+      "cardImage": true,
+      "status": "cancelled",
+      "startedAt": "2026-09-06T13:47:02.429Z",
+      "channelId": "1522994208087212042",
+      "updatedAt": "2026-09-12T13:58:46.583Z",
+      "cleanupMessages": [
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546162450330689629",
+          "createdAt": "2026-09-06T14:16:52.656Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546162487097954444",
+          "createdAt": "2026-09-06T14:17:01.286Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546162516701487264",
+          "createdAt": "2026-09-06T14:17:08.570Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546164880254443542",
+          "createdAt": "2026-09-06T14:26:31.866Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546174547068461067",
+          "createdAt": "2026-09-06T15:04:56.629Z"
+        }
+      ],
+      "reportedBy": null,
+      "reportId": null,
+      "acceptedBy": "332855033228165120",
+      "reportedAt": "2026-09-06T15:05:23.149Z",
+      "closedReason": "Автоматически закрыт: сообщение контракта не найдено.",
+      "closedAt": "2026-09-12T13:58:46.580Z"
+    },
+    "127": {
+      "id": "127",
+      "type": "Металлургия",
+      "templateKey": "metallurgy",
+      "participantLimit": 5,
+      "requiredScreenshots": 5,
+      "imageTone": "gold",
+      "imageSubtitle": "Работаем с металлом",
+      "userId": "332855033228165120",
+      "participants": [
+        "332855033228165120",
+        "323833817175556106",
+        "412560048066265088",
+        "1276772572846887026",
+        "786291648702185562"
+      ],
+      "reportSubmissions": {},
+      "messageId": "1546154962550268037",
+      "cardImage": true,
+      "status": "cancelled",
+      "startedAt": "2026-09-06T13:47:06.285Z",
+      "channelId": "1522994208087212042",
+      "updatedAt": "2026-09-12T13:59:39.198Z",
+      "cleanupMessages": [
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546162492739297372",
+          "createdAt": "2026-09-06T14:17:02.627Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546162520337682567",
+          "createdAt": "2026-09-06T14:17:09.230Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546162598733553758",
+          "createdAt": "2026-09-06T14:17:28.848Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546164907035201567",
+          "createdAt": "2026-09-06T14:26:38.354Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546174572703781034",
+          "createdAt": "2026-09-06T15:05:02.652Z"
+        }
+      ],
+      "reportedBy": null,
+      "reportId": null,
+      "acceptedBy": "332855033228165120",
+      "reportedAt": "2026-09-06T15:05:21.707Z",
+      "closedReason": "Автоматически закрыт: сообщение контракта не найдено.",
+      "closedAt": "2026-09-12T13:59:39.193Z"
+    },
+    "128": {
+      "id": "128",
+      "type": "Металлургия",
+      "templateKey": "metallurgy",
+      "participantLimit": 5,
+      "requiredScreenshots": 5,
+      "imageTone": "gold",
+      "imageSubtitle": "Работаем с металлом",
+      "userId": "323833817175556106",
+      "participants": [
+        "323833817175556106",
+        "786291648702185562",
+        "1276772572846887026",
+        "332855033228165120",
+        "412560048066265088"
+      ],
+      "reportSubmissions": {},
+      "messageId": "1546544082363351151",
+      "cardImage": true,
+      "status": "cancelled",
+      "startedAt": "2026-09-07T15:33:18.498Z",
+      "channelId": "1522994208087212042",
+      "updatedAt": "2026-09-12T13:59:39.491Z",
+      "cleanupMessages": [
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546555233310740483",
+          "createdAt": "2026-09-07T16:17:38.787Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546555246631981066",
+          "createdAt": "2026-09-07T16:17:41.878Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546556532278431764",
+          "createdAt": "2026-09-07T16:22:48.539Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546556816354189324",
+          "createdAt": "2026-09-07T16:23:56.517Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546558328786919577",
+          "createdAt": "2026-09-07T16:29:56.715Z"
+        }
+      ],
+      "reportedBy": null,
+      "reportId": null,
+      "acceptedBy": "412560048066265088",
+      "reportedAt": "2026-09-07T16:49:51.657Z",
+      "closedReason": "Автоматически закрыт: сообщение контракта не найдено.",
+      "closedAt": "2026-09-12T13:59:39.488Z"
+    },
+    "129": {
+      "id": "129",
+      "type": "Товар с корабля",
+      "templateKey": "ship_goods",
+      "participantLimit": 5,
+      "requiredScreenshots": 5,
+      "imageTone": "cyan",
+      "imageSubtitle": "Груз с корабля",
+      "userId": "323833817175556106",
+      "participants": [
+        "323833817175556106",
+        "786291648702185562",
+        "1276772572846887026",
+        "332855033228165120",
+        "412560048066265088"
+      ],
+      "reportSubmissions": {},
+      "messageId": "1546544114181345343",
+      "cardImage": true,
+      "status": "cancelled",
+      "startedAt": "2026-09-07T15:33:26.050Z",
+      "channelId": "1522994208087212042",
+      "updatedAt": "2026-09-12T13:58:47.162Z",
+      "cleanupMessages": [
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546555262238859357",
+          "createdAt": "2026-09-07T16:17:45.927Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546555300704686161",
+          "createdAt": "2026-09-07T16:17:54.692Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546555357675917502",
+          "createdAt": "2026-09-07T16:18:08.312Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546556618144227588",
+          "createdAt": "2026-09-07T16:23:09.002Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546558350622195722",
+          "createdAt": "2026-09-07T16:30:01.933Z"
+        }
+      ],
+      "reportedBy": null,
+      "reportId": null,
+      "acceptedBy": "412560048066265088",
+      "reportedAt": "2026-09-07T16:49:55.160Z",
+      "closedReason": "Автоматически закрыт: сообщение контракта не найдено.",
+      "closedAt": "2026-09-12T13:58:47.159Z"
+    },
+    "130": {
+      "id": "130",
+      "type": "Металлургия",
+      "templateKey": "metallurgy",
+      "participantLimit": 5,
+      "requiredScreenshots": 5,
+      "imageTone": "gold",
+      "imageSubtitle": "Работаем с металлом",
+      "userId": "1276772572846887026",
+      "participants": [
+        "1276772572846887026",
+        "412560048066265088",
+        "1148189572317073429",
+        "1394588811861692446",
+        "789984653037535232"
+      ],
+      "reportSubmissions": {},
+      "messageId": "1546889286971039846",
+      "cardImage": true,
+      "status": "cancelled",
+      "startedAt": "2026-09-08T14:24:59.857Z",
+      "channelId": "1522994208087212042",
+      "updatedAt": "2026-09-12T13:59:39.826Z",
+      "cleanupMessages": [
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546895514195198023",
+          "createdAt": "2026-09-08T14:49:47.211Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546896301323591851",
+          "createdAt": "2026-09-08T14:52:54.530Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546896435658756116",
+          "createdAt": "2026-09-08T14:53:26.562Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546902389167227022",
+          "createdAt": "2026-09-08T15:17:06.031Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546902537192349756",
+          "createdAt": "2026-09-08T15:17:41.356Z"
+        }
+      ],
+      "reportedBy": null,
+      "reportId": null,
+      "acceptedBy": "1276772572846887026",
+      "reportedAt": "2026-09-08T15:24:08.650Z",
+      "closedReason": "Автоматически закрыт: сообщение контракта не найдено.",
+      "closedAt": "2026-09-12T13:59:39.823Z"
+    },
+    "131": {
+      "id": "131",
+      "type": "Товар с корабля",
+      "templateKey": "ship_goods",
+      "participantLimit": 5,
+      "requiredScreenshots": 5,
+      "imageTone": "cyan",
+      "imageSubtitle": "Груз с корабля",
+      "userId": "1276772572846887026",
+      "participants": [
+        "1276772572846887026",
+        "412560048066265088",
+        "1148189572317073429",
+        "1394588811861692446",
+        "789984653037535232"
+      ],
+      "reportSubmissions": {},
+      "messageId": "1546889296726982779",
+      "cardImage": true,
+      "status": "cancelled",
+      "startedAt": "2026-09-08T14:25:02.827Z",
+      "channelId": "1522994208087212042",
+      "updatedAt": "2026-09-12T13:58:53.276Z",
+      "cleanupMessages": [
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546895538874748928",
+          "createdAt": "2026-09-08T14:49:52.835Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546896330595500033",
+          "createdAt": "2026-09-08T14:53:01.538Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546896480705716278",
+          "createdAt": "2026-09-08T14:53:37.411Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546902613029822485",
+          "createdAt": "2026-09-08T15:17:59.393Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1546903316007751790",
+          "createdAt": "2026-09-08T15:20:46.922Z"
+        }
+      ],
+      "reportedBy": null,
+      "reportId": null,
+      "acceptedBy": "1276772572846887026",
+      "reportedAt": "2026-09-08T15:24:11.112Z",
+      "closedReason": "Автоматически закрыт: сообщение контракта не найдено.",
+      "closedAt": "2026-09-12T13:58:53.273Z"
+    },
+    "132": {
+      "id": "132",
+      "type": "Металлургия",
+      "templateKey": "metallurgy",
+      "participantLimit": 5,
+      "requiredScreenshots": 5,
+      "imageTone": "gold",
+      "imageSubtitle": "Работаем с металлом",
+      "userId": "1276772572846887026",
+      "participants": [
+        "1276772572846887026",
+        "826373378104492054",
+        "756540937102164099",
+        "495197554225577985",
+        "502550509643890707"
+      ],
+      "reportSubmissions": {},
+      "messageId": "1547245064261206017",
+      "cardImage": true,
+      "status": "cancelled",
+      "startedAt": "2026-09-09T13:58:42.850Z",
+      "channelId": "1522994208087212042",
+      "updatedAt": "2026-09-12T13:59:40.123Z",
+      "cleanupMessages": [
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547253618346819717",
+          "createdAt": "2026-09-09T14:32:44.559Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547253913336684645",
+          "createdAt": "2026-09-09T14:33:54.935Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547254531677757440",
+          "createdAt": "2026-09-09T14:36:22.111Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547255154053742794",
+          "createdAt": "2026-09-09T14:38:50.878Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547255368671956992",
+          "createdAt": "2026-09-09T14:39:41.707Z"
+        }
+      ],
+      "reportedBy": null,
+      "reportId": null,
+      "acceptedBy": "1276772572846887026",
+      "reportedAt": "2026-09-09T17:08:23.246Z",
+      "closedReason": "Автоматически закрыт: сообщение контракта не найдено.",
+      "closedAt": "2026-09-12T13:59:40.120Z"
+    },
+    "133": {
+      "id": "133",
+      "type": "Товар с корабля",
+      "templateKey": "ship_goods",
+      "participantLimit": 5,
+      "requiredScreenshots": 5,
+      "imageTone": "cyan",
+      "imageSubtitle": "Груз с корабля",
+      "userId": "1276772572846887026",
+      "participants": [
+        "1276772572846887026",
+        "826373378104492054",
+        "756540937102164099",
+        "495197554225577985",
+        "502550509643890707"
+      ],
+      "reportSubmissions": {},
+      "messageId": "1547245073832484896",
+      "cardImage": true,
+      "status": "cancelled",
+      "startedAt": "2026-09-09T13:58:45.035Z",
+      "channelId": "1522994208087212042",
+      "updatedAt": "2026-09-12T13:58:53.909Z",
+      "cleanupMessages": [
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547253574927388702",
+          "createdAt": "2026-09-09T14:32:34.458Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547253950326116383",
+          "createdAt": "2026-09-09T14:34:03.602Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547254578804957285",
+          "createdAt": "2026-09-09T14:36:33.492Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547255195988402276",
+          "createdAt": "2026-09-09T14:39:00.516Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547255218452824134",
+          "createdAt": "2026-09-09T14:39:05.954Z"
+        }
+      ],
+      "reportedBy": null,
+      "reportId": null,
+      "acceptedBy": "1276772572846887026",
+      "reportedAt": "2026-09-09T17:08:20.865Z",
+      "closedReason": "Автоматически закрыт: сообщение контракта не найдено.",
+      "closedAt": "2026-09-12T13:58:53.906Z"
+    },
+    "134": {
+      "id": "134",
+      "type": "Металлургия",
+      "templateKey": "metallurgy",
+      "participantLimit": 5,
+      "requiredScreenshots": 5,
+      "imageTone": "gold",
+      "imageSubtitle": "Работаем с металлом",
+      "userId": "412560048066265088",
+      "participants": [
+        "412560048066265088",
+        "826373378104492054",
+        "1276772572846887026",
+        "332855033228165120",
+        "495197554225577985"
+      ],
+      "reportSubmissions": {},
+      "messageId": "1547617460650385440",
+      "cardImage": true,
+      "status": "cancelled",
+      "startedAt": "2026-09-10T14:38:28.324Z",
+      "channelId": "1522994208087212042",
+      "updatedAt": "2026-09-12T13:59:45.110Z",
+      "cleanupMessages": [
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547623714466697296",
+          "createdAt": "2026-09-10T15:03:20.985Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547636955188174858",
+          "createdAt": "2026-09-10T15:55:57.902Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547637317634756648",
+          "createdAt": "2026-09-10T15:57:24.092Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547648994824691763",
+          "createdAt": "2026-09-10T16:43:48.216Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547657436544897037",
+          "createdAt": "2026-09-10T17:17:20.822Z"
+        }
+      ],
+      "reportedBy": null,
+      "reportId": null,
+      "acceptedBy": "412560048066265088",
+      "reportedAt": "2026-09-10T17:18:27.140Z",
+      "closedReason": "Автоматически закрыт: сообщение контракта не найдено.",
+      "closedAt": "2026-09-12T13:59:45.106Z"
+    },
+    "135": {
+      "id": "135",
+      "type": "Товар с корабля",
+      "templateKey": "ship_goods",
+      "participantLimit": 5,
+      "requiredScreenshots": 5,
+      "imageTone": "cyan",
+      "imageSubtitle": "Груз с корабля",
+      "userId": "412560048066265088",
+      "participants": [
+        "412560048066265088",
+        "826373378104492054",
+        "1276772572846887026",
+        "332855033228165120",
+        "495197554225577985"
+      ],
+      "reportSubmissions": {},
+      "messageId": "1547617476072706069",
+      "cardImage": true,
+      "status": "cancelled",
+      "startedAt": "2026-09-10T14:38:32.364Z",
+      "channelId": "1522994208087212042",
+      "updatedAt": "2026-09-12T13:58:54.499Z",
+      "cleanupMessages": [
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547623741440393246",
+          "createdAt": "2026-09-10T15:03:27.367Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547636970069557328",
+          "createdAt": "2026-09-10T15:56:01.328Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547637366632620142",
+          "createdAt": "2026-09-10T15:57:35.799Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547648960351445142",
+          "createdAt": "2026-09-10T16:43:40.081Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1547657303132475413",
+          "createdAt": "2026-09-10T17:16:49.056Z"
+        }
+      ],
+      "reportedBy": null,
+      "reportId": null,
+      "acceptedBy": "412560048066265088",
+      "reportedAt": "2026-09-10T17:18:25.512Z",
+      "closedReason": "Автоматически закрыт: сообщение контракта не найдено.",
+      "closedAt": "2026-09-12T13:58:54.496Z"
+    },
+    "136": {
+      "id": "136",
+      "type": "Металлургия",
+      "templateKey": "metallurgy",
+      "participantLimit": 5,
+      "requiredScreenshots": 5,
+      "imageTone": "gold",
+      "imageSubtitle": "Работаем с металлом",
+      "userId": "1276772572846887026",
+      "participants": [
+        "1276772572846887026",
+        "495197554225577985",
+        "1394588811861692446",
+        "323833817175556106",
+        "786291648702185562"
+      ],
+      "reportSubmissions": {},
+      "messageId": "1547988538312761414",
+      "cardImage": true,
+      "status": "cancelled",
+      "startedAt": "2026-09-11T15:12:59.807Z",
+      "channelId": "1522994208087212042",
+      "updatedAt": "2026-09-12T13:59:45.474Z",
+      "cleanupMessages": [
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548001870226657311",
+          "createdAt": "2026-09-11T16:06:00.105Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548001872189591605",
+          "createdAt": "2026-09-11T16:06:00.561Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548001964283924644",
+          "createdAt": "2026-09-11T16:06:22.485Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548001986350162102",
+          "createdAt": "2026-09-11T16:06:27.993Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548002436596244595",
+          "createdAt": "2026-09-11T16:08:15.218Z"
+        }
+      ],
+      "reportedBy": null,
+      "reportId": null,
+      "acceptedBy": "1276772572846887026",
+      "reportedAt": "2026-09-11T16:08:48.954Z",
+      "closedReason": "Автоматически закрыт: сообщение контракта не найдено.",
+      "closedAt": "2026-09-12T13:59:45.471Z"
+    },
+    "137": {
+      "id": "137",
+      "type": "Товар с корабля",
+      "templateKey": "ship_goods",
+      "participantLimit": 5,
+      "requiredScreenshots": 5,
+      "imageTone": "cyan",
+      "imageSubtitle": "Груз с корабля",
+      "userId": "1276772572846887026",
+      "participants": [
+        "1276772572846887026",
+        "495197554225577985",
+        "1394588811861692446",
+        "323833817175556106",
+        "786291648702185562"
+      ],
+      "reportSubmissions": {},
+      "messageId": "1547988551981858836",
+      "cardImage": true,
+      "status": "cancelled",
+      "startedAt": "2026-09-11T15:13:03.303Z",
+      "channelId": "1522994208087212042",
+      "updatedAt": "2026-09-12T13:58:59.730Z",
+      "cleanupMessages": [
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548001925889392641",
+          "createdAt": "2026-09-11T16:06:13.909Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548001989441486849",
+          "createdAt": "2026-09-11T16:06:28.520Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548002026661748838",
+          "createdAt": "2026-09-11T16:06:37.543Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548002077005848698",
+          "createdAt": "2026-09-11T16:06:49.438Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548002502438555678",
+          "createdAt": "2026-09-11T16:08:30.844Z"
+        }
+      ],
+      "reportedBy": null,
+      "reportId": null,
+      "acceptedBy": "1276772572846887026",
+      "reportedAt": "2026-09-11T16:08:52.903Z",
+      "closedReason": "Автоматически закрыт: сообщение контракта не найдено.",
+      "closedAt": "2026-09-12T13:58:59.727Z"
+    },
+    "138": {
+      "id": "138",
+      "type": "Товар с корабля",
+      "templateKey": "ship_goods",
+      "participantLimit": 5,
+      "requiredScreenshots": 5,
+      "imageTone": "cyan",
+      "imageSubtitle": "Груз с корабля",
+      "userId": "1276772572846887026",
+      "participants": [
+        "1276772572846887026",
+        "323833817175556106",
+        "332855033228165120",
+        "826373378104492054",
+        "495197554225577985"
+      ],
+      "reportSubmissions": {
+        "323833817175556106": {
+          "userId": "323833817175556106",
+          "channelId": "1522994208087212042",
+          "messageId": "1548340777199861760",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548340776864579625/image.png?ex=6aa6b437&is=6aa562b7&hm=6ef86b59a275ef9081bc24802c288d2eba0b5d1d24a1b84a5dac84ac2743395f&",
+          "createdAt": "2026-09-12T14:32:40.749Z"
+        },
+        "1276772572846887026": {
+          "userId": "1276772572846887026",
+          "channelId": "1522994208087212042",
+          "messageId": "1548342005157859409",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548342004528979968/Screenshot_116.png?ex=6aa6b55c&is=6aa563dc&hm=7fa685a3a81eab45d794e617dcb27339c74257763d18f8e7a422481cff02b195&",
+          "createdAt": "2026-09-12T14:37:33.715Z"
+        },
+        "826373378104492054": {
+          "userId": "826373378104492054",
+          "channelId": "1522994208087212042",
+          "messageId": "1548343470861852702",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548343470475841668/image.png?ex=6aa6b6ba&is=6aa5653a&hm=0304932bfea10896eddc5fa673cdd94c243ae3a006a8f6ac51481542d89efa24&",
+          "createdAt": "2026-09-12T14:43:22.995Z"
+        },
+        "332855033228165120": {
+          "userId": "332855033228165120",
+          "channelId": "1522994208087212042",
+          "messageId": "1548343529460207668",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548343529351151676/Screenshot_117.png?ex=6aa6b6c8&is=6aa56548&hm=06a4fb1202eaf3758f61e132135d8b2c440f1176c40ec7676b58a09508e2ff22&",
+          "createdAt": "2026-09-12T14:43:36.922Z"
+        },
+        "495197554225577985": {
+          "userId": "495197554225577985",
+          "channelId": "1522994208087212042",
+          "messageId": "1548357129629470783",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548357129537065011/Grand_Theft_Auto_V_Screenshot_2026.09.12_-_20.38.00.34.png?ex=6aa6c372&is=6aa571f2&hm=b4addbb45bce486708b6152513a38af5b72d6cfc6e255a30403b5b07a188f50d&",
+          "createdAt": "2026-09-12T15:37:39.533Z"
+        }
+      },
+      "messageId": "1548332307125895369",
+      "cardImage": true,
+      "status": "reported",
+      "startedAt": "2026-09-12T13:58:59.743Z",
+      "channelId": "1522994208087212042",
+      "updatedAt": "2026-09-13T02:24:07.140Z",
+      "cleanupMessages": [
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548340782346281033",
+          "createdAt": "2026-09-12T14:32:42.044Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548342012284117063",
+          "createdAt": "2026-09-12T14:37:35.332Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548343476247204007",
+          "createdAt": "2026-09-12T14:43:24.213Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548343536070430873",
+          "createdAt": "2026-09-12T14:43:38.538Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548357139163254879",
+          "createdAt": "2026-09-12T15:37:41.869Z"
+        }
+      ],
+      "reportedBy": [
+        "1276772572846887026",
+        "323833817175556106",
+        "332855033228165120",
+        "826373378104492054",
+        "495197554225577985"
+      ],
+      "reportId": "1",
+      "acceptedBy": "1276772572846887026",
+      "reportedAt": "2026-09-13T02:24:07.137Z"
+    },
+    "139": {
+      "id": "139",
+      "type": "Металлургия",
+      "templateKey": "metallurgy",
+      "participantLimit": 5,
+      "requiredScreenshots": 5,
+      "imageTone": "gold",
+      "imageSubtitle": "Работаем с металлом",
+      "userId": "1276772572846887026",
+      "participants": [
+        "1276772572846887026",
+        "323833817175556106",
+        "332855033228165120",
+        "826373378104492054",
+        "495197554225577985"
+      ],
+      "reportSubmissions": {
+        "323833817175556106": {
+          "userId": "323833817175556106",
+          "channelId": "1522994208087212042",
+          "messageId": "1548340814927761508",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548340814604931212/image.png?ex=6aa6b440&is=6aa562c0&hm=da01fc00f419116628cd64a20fb8c2935469787e1dbc9e19f1748d6781ff52ed&",
+          "createdAt": "2026-09-12T14:32:49.696Z"
+        },
+        "1276772572846887026": {
+          "userId": "1276772572846887026",
+          "channelId": "1522994208087212042",
+          "messageId": "1548342057901363310",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548342057616146502/Screenshot_117.png?ex=6aa6b569&is=6aa563e9&hm=9289058d7f6cd6bcbc447eb11c9d4626491ca37b3c28ed92eea60a4d7287d113&",
+          "createdAt": "2026-09-12T14:37:46.066Z"
+        },
+        "826373378104492054": {
+          "userId": "826373378104492054",
+          "channelId": "1522994208087212042",
+          "messageId": "1548343496950423572",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548343496438456380/image.png?ex=6aa6b6c0&is=6aa56540&hm=b04499b6a8f1ae5e5905564f8611c511708ac058dd185d4bfe7bd89515cc7bc0&",
+          "createdAt": "2026-09-12T14:43:29.127Z"
+        },
+        "332855033228165120": {
+          "userId": "332855033228165120",
+          "channelId": "1522994208087212042",
+          "messageId": "1548343718552277123",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548343718099025940/Screenshot_117.png?ex=6aa6b6f5&is=6aa56575&hm=b7545780d065681dd14c565999a6817b0b3fd4ce2aa3983a93600f79faf84338&",
+          "createdAt": "2026-09-12T14:44:21.978Z"
+        },
+        "495197554225577985": {
+          "userId": "495197554225577985",
+          "channelId": "1522994208087212042",
+          "messageId": "1548357204011253841",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548357203348557834/Grand_Theft_Auto_V_Screenshot_2026.09.12_-_20.38.00.34.png?ex=6aa6c384&is=6aa57204&hm=3bf5c1c4ed70df4bdd40c8c811b6c484db8d3aeee2fdfe7bd8fb0df2bde2a477&",
+          "createdAt": "2026-09-12T15:37:57.107Z"
+        }
+      },
+      "messageId": "1548332498222719148",
+      "cardImage": true,
+      "status": "reported",
+      "startedAt": "2026-09-12T13:59:45.484Z",
+      "channelId": "1522994208087212042",
+      "updatedAt": "2026-09-13T02:24:09.527Z",
+      "cleanupMessages": [
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548340825140891719",
+          "createdAt": "2026-09-12T14:32:52.270Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548342062116773949",
+          "createdAt": "2026-09-12T14:37:47.105Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548343501001855147",
+          "createdAt": "2026-09-12T14:43:30.208Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548343725350977618",
+          "createdAt": "2026-09-12T14:44:23.790Z"
+        },
+        {
+          "channelId": "1522994208087212042",
+          "messageId": "1548357213377134695",
+          "createdAt": "2026-09-12T15:37:59.354Z"
+        }
+      ],
+      "reportedBy": [
+        "1276772572846887026",
+        "323833817175556106",
+        "332855033228165120",
+        "826373378104492054",
+        "495197554225577985"
+      ],
+      "reportId": "2",
+      "acceptedBy": "1276772572846887026",
+      "reportedAt": "2026-09-13T02:24:09.525Z"
+    }
+  },
+  "contractCooldowns": {},
+  "scheduledAnnouncements": {},
+  "polls": {},
+  "pendingReports": {},
+  "pendingGiveawayProofs": {},
+  "reports": {
+    "1": {
+      "id": "1",
+      "contractId": "138",
+      "screenshots": [
+        {
+          "userId": "1276772572846887026",
+          "channelId": "1522994208087212042",
+          "messageId": "1548342005157859409",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548342004528979968/Screenshot_116.png?ex=6aa6b55c&is=6aa563dc&hm=7fa685a3a81eab45d794e617dcb27339c74257763d18f8e7a422481cff02b195&",
+          "createdAt": "2026-09-12T14:37:33.715Z"
+        },
+        {
+          "userId": "323833817175556106",
+          "channelId": "1522994208087212042",
+          "messageId": "1548340777199861760",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548340776864579625/image.png?ex=6aa6b437&is=6aa562b7&hm=6ef86b59a275ef9081bc24802c288d2eba0b5d1d24a1b84a5dac84ac2743395f&",
+          "createdAt": "2026-09-12T14:32:40.749Z"
+        },
+        {
+          "userId": "332855033228165120",
+          "channelId": "1522994208087212042",
+          "messageId": "1548343529460207668",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548343529351151676/Screenshot_117.png?ex=6aa6b6c8&is=6aa56548&hm=06a4fb1202eaf3758f61e132135d8b2c440f1176c40ec7676b58a09508e2ff22&",
+          "createdAt": "2026-09-12T14:43:36.922Z"
+        },
+        {
+          "userId": "826373378104492054",
+          "channelId": "1522994208087212042",
+          "messageId": "1548343470861852702",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548343470475841668/image.png?ex=6aa6b6ba&is=6aa5653a&hm=0304932bfea10896eddc5fa673cdd94c243ae3a006a8f6ac51481542d89efa24&",
+          "createdAt": "2026-09-12T14:43:22.995Z"
+        },
+        {
+          "userId": "495197554225577985",
+          "channelId": "1522994208087212042",
+          "messageId": "1548357129629470783",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548357129537065011/Grand_Theft_Auto_V_Screenshot_2026.09.12_-_20.38.00.34.png?ex=6aa6c372&is=6aa571f2&hm=b4addbb45bce486708b6152513a38af5b72d6cfc6e255a30403b5b07a188f50d&",
+          "createdAt": "2026-09-12T15:37:39.533Z"
+        }
+      ],
+      "status": "accepted",
+      "createdAt": "2026-09-12T15:37:40.023Z",
+      "reviewedBy": "1276772572846887026",
+      "reviewedAt": "2026-09-13T02:24:07.131Z",
+      "updatedAt": "2026-09-13T02:24:07.134Z"
+    },
+    "2": {
+      "id": "2",
+      "contractId": "139",
+      "screenshots": [
+        {
+          "userId": "1276772572846887026",
+          "channelId": "1522994208087212042",
+          "messageId": "1548342057901363310",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548342057616146502/Screenshot_117.png?ex=6aa6b569&is=6aa563e9&hm=9289058d7f6cd6bcbc447eb11c9d4626491ca37b3c28ed92eea60a4d7287d113&",
+          "createdAt": "2026-09-12T14:37:46.066Z"
+        },
+        {
+          "userId": "323833817175556106",
+          "channelId": "1522994208087212042",
+          "messageId": "1548340814927761508",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548340814604931212/image.png?ex=6aa6b440&is=6aa562c0&hm=da01fc00f419116628cd64a20fb8c2935469787e1dbc9e19f1748d6781ff52ed&",
+          "createdAt": "2026-09-12T14:32:49.696Z"
+        },
+        {
+          "userId": "332855033228165120",
+          "channelId": "1522994208087212042",
+          "messageId": "1548343718552277123",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548343718099025940/Screenshot_117.png?ex=6aa6b6f5&is=6aa56575&hm=b7545780d065681dd14c565999a6817b0b3fd4ce2aa3983a93600f79faf84338&",
+          "createdAt": "2026-09-12T14:44:21.978Z"
+        },
+        {
+          "userId": "826373378104492054",
+          "channelId": "1522994208087212042",
+          "messageId": "1548343496950423572",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548343496438456380/image.png?ex=6aa6b6c0&is=6aa56540&hm=b04499b6a8f1ae5e5905564f8611c511708ac058dd185d4bfe7bd89515cc7bc0&",
+          "createdAt": "2026-09-12T14:43:29.127Z"
+        },
+        {
+          "userId": "495197554225577985",
+          "channelId": "1522994208087212042",
+          "messageId": "1548357204011253841",
+          "imageUrl": "https://cdn.discordapp.com/attachments/1522994208087212042/1548357203348557834/Grand_Theft_Auto_V_Screenshot_2026.09.12_-_20.38.00.34.png?ex=6aa6c384&is=6aa57204&hm=3bf5c1c4ed70df4bdd40c8c811b6c484db8d3aeee2fdfe7bd8fb0df2bde2a477&",
+          "createdAt": "2026-09-12T15:37:57.107Z"
+        }
+      ],
+      "status": "accepted",
+      "createdAt": "2026-09-12T15:37:57.855Z",
+      "reviewedBy": "1276772572846887026",
+      "reviewedAt": "2026-09-13T02:24:09.518Z",
+      "updatedAt": "2026-09-13T02:24:09.522Z"
+    }
+  },
+  "applications": {
+    "2": {
+      "id": "2",
+      "number": "2",
+      "userId": "323833817175556106",
+      "answers": {
+        "nickname": "dasdas",
+        "age": "ddsadas",
+        "online": "dasdsadasdadasd",
+        "experience": "asdsadsadasdas",
+        "reason": "dsadsadasdasdasd"
+      },
+      "messageId": "1522884043551801364",
+      "status": "accepted",
+      "createdAt": "2026-07-04T08:37:28.033Z",
+      "channelId": "1522020763547467806",
+      "updatedAt": "2026-07-04T08:38:15.067Z",
+      "reviewerId": "323833817175556106",
+      "reviewedAt": "2026-07-04T08:37:58.175Z",
+      "handledBy": "323833817175556106",
+      "closedAt": "2026-07-04T08:38:15.067Z"
+    },
+    "3": {
+      "id": "3",
+      "number": "3",
+      "userId": "332855033228165120",
+      "answers": {
+        "nickname": "Даша",
+        "age": "26",
+        "online": "2-3",
+        "experience": "да есь",
+        "reason": "мяу мяу мяу"
+      },
+      "messageId": "1522907303320486000",
+      "status": "accepted",
+      "createdAt": "2026-07-04T10:09:53.570Z",
+      "channelId": "1522020763547467806",
+      "updatedAt": "2026-07-04T10:10:47.088Z",
+      "reviewerId": "332855033228165120",
+      "reviewedAt": "2026-07-04T10:10:12.972Z",
+      "handledBy": "332855033228165120",
+      "closedAt": "2026-07-04T10:10:47.087Z"
+    },
+    "4": {
+      "id": "4",
+      "number": "4",
+      "userId": "332855033228165120",
+      "answers": {
+        "nickname": "Даша",
+        "age": "мяу мяу",
+        "online": "2-3",
+        "experience": "есьььь",
+        "reason": "мяу мяу мяу"
+      },
+      "messageId": "1522907924215762987",
+      "status": "accepted",
+      "createdAt": "2026-07-04T10:12:21.707Z",
+      "channelId": "1522020763547467806",
+      "updatedAt": "2026-07-04T10:22:58.286Z",
+      "reviewerId": "323833817175556106",
+      "reviewedAt": "2026-07-04T10:12:25.315Z",
+      "handledBy": "323833817175556106",
+      "closedAt": "2026-07-04T10:22:58.285Z"
+    },
+    "5": {
+      "id": "5",
+      "number": "5",
+      "userId": "323833817175556106",
+      "answers": {
+        "nickname": "321312",
+        "age": "321312",
+        "online": "321312",
+        "experience": "321312321321",
+        "reason": "3123121321321312"
+      },
+      "messageId": "1522910667164618825",
+      "status": "closed",
+      "createdAt": "2026-07-04T10:23:15.521Z",
+      "channelId": "1522020763547467806",
+      "updatedAt": "2026-07-04T10:25:03.587Z",
+      "handledBy": "323833817175556106",
+      "closedAt": "2026-07-04T10:25:03.586Z"
+    },
+    "6": {
+      "id": "6",
+      "number": "6",
+      "userId": "332855033228165120",
+      "answers": {
+        "nickname": "даша",
+        "age": "13",
+        "online": "2-3",
+        "experience": "естььььььь",
+        "reason": "киса киса мяу мяу"
+      },
+      "messageId": "1522911630630060073",
+      "status": "rejected",
+      "createdAt": "2026-07-04T10:27:05.205Z",
+      "channelId": "1522020763547467806",
+      "updatedAt": "2026-07-04T10:28:41.254Z",
+      "reviewerId": "323833817175556106",
+      "reviewedAt": "2026-07-04T10:27:14.337Z",
+      "handledBy": "332855033228165120",
+      "closedAt": "2026-07-04T10:28:41.253Z"
+    },
+    "7": {
+      "id": "7",
+      "number": "7",
+      "userId": "412560048066265088",
+      "answers": {
+        "nickname": "фывф",
+        "age": "фывфы",
+        "online": "фывфы",
+        "experience": "фывфы",
+        "reason": "фывффыаывф"
+      },
+      "messageId": "1522911850990403604",
+      "status": "accepted",
+      "createdAt": "2026-07-04T10:27:57.633Z",
+      "channelId": "1522020763547467806",
+      "updatedAt": "2026-07-04T10:28:17.696Z",
+      "reviewerId": "323833817175556106",
+      "reviewedAt": "2026-07-04T10:27:59.984Z",
+      "handledBy": "323833817175556106",
+      "closedAt": "2026-07-04T10:28:17.695Z"
+    },
+    "8": {
+      "id": "8",
+      "number": "8",
+      "userId": "323833817175556106",
+      "answers": {
+        "nickname": "fsdfdsfds",
+        "age": "fdsfdsfdsfds",
+        "online": "fdsfdsfdsfsd",
+        "experience": "fdsfdsfdsfdsf",
+        "reason": "fdsfdsfdsfsd"
+      },
+      "messageId": "1522999238815121588",
+      "status": "accepted",
+      "createdAt": "2026-07-04T16:15:12.008Z",
+      "channelId": "1522993733778538659",
+      "updatedAt": "2026-07-04T16:15:26.987Z",
+      "reviewerId": "323833817175556106",
+      "reviewedAt": "2026-07-04T16:15:23.198Z",
+      "handledBy": "323833817175556106",
+      "closedAt": "2026-07-04T16:15:26.986Z"
+    },
+    "9": {
+      "id": "9",
+      "number": "9",
+      "userId": "366463295399395329",
+      "answers": {
+        "nickname": "Enzo Ыгарь",
+        "age": "14",
+        "online": "1 час",
+        "experience": "Форму заставляли шить",
+        "reason": "афкшить хочу люто"
+      },
+      "messageId": "1523215204937236541",
+      "status": "accepted",
+      "createdAt": "2026-07-05T06:33:23.973Z",
+      "channelId": "1522993733778538659",
+      "updatedAt": "2026-07-05T06:33:51.486Z",
+      "reviewerId": "332855033228165120",
+      "reviewedAt": "2026-07-05T06:33:33.502Z",
+      "handledBy": "332855033228165120",
+      "closedAt": "2026-07-05T06:33:51.485Z"
+    },
+    "10": {
+      "id": "10",
+      "number": "10",
+      "userId": "site:1785712264363",
+      "answers": {
+        "discord": "nonamedev.tech",
+        "nickname": "Тест сайта",
+        "age": "Тест сайта",
+        "online": "Тест сайта",
+        "experience": "Тест сайта",
+        "reason": "Тест сайта"
+      },
+      "messageId": "1533613207619506362",
+      "status": "rejected",
+      "createdAt": "2026-08-02T23:11:04.366Z",
+      "source": "site",
+      "contactDiscord": "nonamedev.tech",
+      "autoDmAvailable": false,
+      "updatedAt": "2026-08-02T23:13:34.728Z",
+      "channelId": "1526888934985175070",
+      "reviewerId": "323833817175556106",
+      "reviewedAt": "2026-08-02T23:13:27.393Z",
+      "handledBy": "323833817175556106",
+      "closedAt": "2026-08-02T23:13:34.723Z"
+    },
+    "11": {
+      "id": "11",
+      "number": "11",
+      "userId": "site:1785712564550",
+      "answers": {
+        "discord": "nonamedev.tech",
+        "nickname": "Тест сайта",
+        "age": "Тест сайта",
+        "online": "Тест сайта",
+        "experience": "Тест сайта",
+        "reason": "Тест сайта"
+      },
+      "messageId": "1533614466757951591",
+      "status": "rejected",
+      "createdAt": "2026-08-02T23:16:04.555Z",
+      "source": "site",
+      "contactDiscord": "nonamedev.tech",
+      "autoDmAvailable": false,
+      "updatedAt": "2026-08-02T23:29:46.993Z",
+      "channelId": "1526888934985175070",
+      "handledBy": "323833817175556106",
+      "closedAt": "2026-08-02T23:29:46.990Z"
+    },
+    "12": {
+      "id": "12",
+      "number": "12",
+      "userId": "323833817175556106",
+      "answers": {
+        "discord": "nonamedev.tech",
+        "nickname": "Тест тега",
+        "age": "Тест сайта",
+        "online": "Тест сайта",
+        "experience": "Тест сайта",
+        "reason": "Тест сайта",
+        "discordId": "323833817175556106"
+      },
+      "messageId": "1533619588045078539",
+      "status": "accepted",
+      "createdAt": "2026-08-02T23:36:25.529Z",
+      "source": "site",
+      "contactDiscord": "nonamedev.tech",
+      "autoDmAvailable": true,
+      "updatedAt": "2026-08-02T23:36:57.071Z",
+      "channelId": "1526888934985175070",
+      "reviewerId": "323833817175556106",
+      "reviewedAt": "2026-08-02T23:36:43.135Z",
+      "handledBy": "323833817175556106",
+      "closedAt": "2026-08-02T23:36:57.068Z"
+    },
+    "13": {
+      "id": "13",
+      "number": "13",
+      "userId": "323833817175556106",
+      "answers": {
+        "discord": "nonamedev.tech",
+        "nickname": "Тест без онлайна",
+        "age": "Тест сайта",
+        "experience": "Тест сайта",
+        "reason": "Тест сайта",
+        "discordId": "323833817175556106"
+      },
+      "messageId": "1533620864720044093",
+      "status": "rejected",
+      "createdAt": "2026-08-02T23:41:29.765Z",
+      "source": "site",
+      "contactDiscord": "nonamedev.tech",
+      "autoDmAvailable": true,
+      "updatedAt": "2026-08-02T23:41:37.310Z",
+      "channelId": "1526888934985175070",
+      "reviewerId": "323833817175556106",
+      "reviewedAt": "2026-08-02T23:41:34.485Z",
+      "handledBy": "323833817175556106",
+      "closedAt": "2026-08-02T23:41:37.305Z"
+    },
+    "14": {
+      "id": "14",
+      "number": "14",
+      "userId": "323833817175556106",
+      "answers": {
+        "discord": "nonamedev.tech",
+        "nickname": "Тест сайта",
+        "age": "Тест сайта",
+        "experience": "Тест сайта",
+        "reason": "Тест сайта",
+        "discordId": "323833817175556106"
+      },
+      "messageId": "1533791426322759802",
+      "status": "rejected",
+      "createdAt": "2026-08-03T10:59:14.274Z",
+      "source": "site",
+      "contactDiscord": "nonamedev.tech",
+      "autoDmAvailable": true,
+      "updatedAt": "2026-08-03T11:02:52.285Z",
+      "channelId": "1526888934985175070",
+      "handledBy": "323833817175556106",
+      "closedAt": "2026-08-03T11:02:52.280Z"
+    },
+    "15": {
+      "id": "15",
+      "number": "15",
+      "userId": "323833817175556106",
+      "answers": {
+        "discord": "nonamedev.tech",
+        "nickname": "тест сайта",
+        "age": "тест сайта",
+        "experience": "тест сайта",
+        "reason": "тест сайта",
+        "discordId": "323833817175556106"
+      },
+      "messageId": "1534196221491675379",
+      "status": "open",
+      "createdAt": "2026-08-04T13:47:43.454Z",
+      "source": "site",
+      "contactDiscord": "nonamedev.tech",
+      "autoDmAvailable": true,
+      "updatedAt": "2026-08-04T13:47:44.361Z",
+      "channelId": "1526888934985175070"
+    }
+  },
+  "familyMemberMessages": [
+    {
+      "guildId": "1304852339546656778",
+      "channelId": "1498675338782445579",
+      "messageId": "1524559838552653884",
+      "createdAt": "2026-07-08T23:36:34.344Z"
+    }
+  ],
+  "birthdayMessages": [
+    {
+      "guildId": "1304852339546656778",
+      "channelId": "1524064475584532490",
+      "messageId": "1540659265847431229",
+      "createdAt": "2026-08-22T09:49:54.519Z"
+    }
+  ],
+  "familyMemberStaticIds": {
+    "1006535604823134230": "408519",
+    "612998712368693261": "211968",
+    "1065742135778869288": "386169",
+    "479320311326703627": "324345",
+    "1123282640863240303": "397519",
+    "896433764564090901": "369060",
+    "287938923190026240": "23924",
+    "1041990111161757716": "334972",
+    "594903311711469568": "389822",
+    "789984653037535232": "406396",
+    "826100899813261372": "333044",
+    "366463295399395329": "74272",
+    "566305775010578432": "226702",
+    "917054819301199934": "272216",
+    "259689788054044672": "415126",
+    "428619448426168322": "336124",
+    "1432408900333732028": "407949",
+    "826373378104492054": "23924",
+    "245184035351953409": "239059",
+    "1292037942688350218": "278054",
+    "1148189572317073429": "258848",
+    "384081747802849280": "419890",
+    "332855033228165120": "327240",
+    "323833817175556106": "384025",
+    "827209221279055892": "327240",
+    "1423298485880360971": "424545",
+    "996049951228440659": "424446",
+    "1276772572846887026": "324342",
+    "425607868847226881": "208986",
+    "1394588811861692446": "131792",
+    "786291648702185562": "156777",
+    "756540937102164099": "278054"
+  },
+  "familyMemberDisplayNames": {
+    "1006535604823134230": "Kishiki Amateru",
+    "612998712368693261": "Aza Miyata",
+    "1065742135778869288": "Fadio Tsarev",
+    "479320311326703627": "Marti Makfky",
+    "1123282640863240303": "Tokaji Amateru",
+    "896433764564090901": "Cheba Amateru",
+    "287938923190026240": "Artemio Hale",
+    "1041990111161757716": "Darkich Amateru",
+    "594903311711469568": "Razim Sato",
+    "789984653037535232": "Den Amateru",
+    "826100899813261372": "Endreu Amateru",
+    "366463295399395329": "Eggsy Amateru",
+    "566305775010578432": "Kirill Viskonttie",
+    "917054819301199934": "Polly Amateru",
+    "259689788054044672": "Aabraham Katalherman",
+    "428619448426168322": "Sasha Amateru",
+    "1432408900333732028": "Seth Amateru",
+    "826373378104492054": "Taisia Amateru",
+    "245184035351953409": "Waldemar Amateru",
+    "1292037942688350218": "Jeffrey Amateru",
+    "1148189572317073429": "Rianna Amateru",
+    "384081747802849280": "Bob Amateru",
+    "1495891575350497396": "Неактив",
+    "332855033228165120": "Inez Amateru",
+    "323833817175556106": "Yuu Amateru",
+    "827209221279055892": "Kevin Amateru",
+    "398381599848136704": "Не в семье",
+    "523536282287341568": "Не в семье",
+    "1276772572846887026": "Slavik Amateru",
+    "242954367806865418": "Не в семье",
+    "1423298485880360971": "Andy  Amateru",
+    "996049951228440659": "Duccio Kuri",
+    "425607868847226881": "Dmitry Amateru",
+    "1394588811861692446": "Elizabeth Amateru",
+    "1486306394406916306": "Bob Amateru",
+    "786291648702185562": "Tireon Amateru",
+    "1343075091956629598": "афк",
+    "243035937452326912": "не в семье",
+    "756540937102164099": "Jeffrey Amateru",
+    "1525261997250318358": "хз кто"
+  },
+  "profileStatAdjustments": {
+    "323833817175556106": {
+      "contractsStarted": {
+        "all": -1,
+        "month": -1,
+        "week": -1
+      },
+      "contractsParticipated": {
+        "all": 0,
+        "month": 0,
+        "week": 0
+      },
+      "acceptedReports": {
+        "all": 2,
+        "month": 2,
+        "week": 2
+      },
+      "giveawayParticipated": {
+        "all": 0,
+        "month": 0,
+        "week": 0
+      },
+      "giveawayWins": {
+        "all": 0,
+        "month": 0,
+        "week": 0
+      }
+    },
+    "332855033228165120": {
+      "contractsStarted": {
+        "all": 0,
+        "month": 0,
+        "week": 0
+      },
+      "contractsParticipated": {
+        "all": 0,
+        "month": 0,
+        "week": 0
+      },
+      "acceptedReports": {
+        "all": 0,
+        "month": 0,
+        "week": 0
+      },
+      "giveawayParticipated": {
+        "all": 0,
+        "month": 0,
+        "week": 0
+      },
+      "giveawayWins": {
+        "all": 0,
+        "month": 0,
+        "week": 0
+      }
+    },
+    "826373378104492054": {
+      "contractsStarted": {
+        "all": 0,
+        "month": 0,
+        "week": 0
+      },
+      "contractsParticipated": {
+        "all": 0,
+        "month": 0,
+        "week": 0
+      },
+      "acceptedReports": {
+        "all": 0,
+        "month": 0,
+        "week": 0
+      },
+      "giveawayParticipated": {
+        "all": 0,
+        "month": 0,
+        "week": 0
+      },
+      "giveawayWins": {
+        "all": 0,
+        "month": 0,
+        "week": 0
+      }
+    }
+  },
+  "birthdays": {
+    "1292037942688350218": {
+      "userId": "1292037942688350218",
+      "displayName": "Алексей",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "1006535604823134230": {
+      "userId": "1006535604823134230",
+      "displayName": "Андрей",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "612998712368693261": {
+      "userId": "612998712368693261",
+      "displayName": "Артём",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "1065742135778869288": {
+      "userId": "1065742135778869288",
+      "displayName": "Владислав",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "479320311326703627": {
+      "userId": "479320311326703627",
+      "displayName": "Денис",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "1123282640863240303": {
+      "userId": "1123282640863240303",
+      "displayName": "Мирон",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "896433764564090901": {
+      "userId": "896433764564090901",
+      "displayName": "Тимофей",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "1148189572317073429": {
+      "userId": "1148189572317073429",
+      "displayName": "Виктория",
+      "date": "09-22",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "287938923190026240": {
+      "userId": "287938923190026240",
+      "displayName": "Артемий",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "594903311711469568": {
+      "userId": "594903311711469568",
+      "displayName": "DDT | Razim Drift",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "789984653037535232": {
+      "userId": "789984653037535232",
+      "displayName": "Александр",
+      "date": "07-06",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "384081747802849280": {
+      "userId": "384081747802849280",
+      "displayName": "Den | Cаня 2.0",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "826100899813261372": {
+      "userId": "826100899813261372",
+      "displayName": "Андрей",
+      "date": "07-28",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z",
+      "lastCongratulatedYear": "2026",
+      "congratulatedAt": "2026-07-27T21:32:05.611Z"
+    },
+    "366463295399395329": {
+      "userId": "366463295399395329",
+      "displayName": "Игорь",
+      "date": "02-22",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "566305775010578432": {
+      "userId": "566305775010578432",
+      "displayName": "Кирилл",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "1495891575350497396": {
+      "userId": "1495891575350497396",
+      "displayName": "Negrila11",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "917054819301199934": {
+      "userId": "917054819301199934",
+      "displayName": "Полина",
+      "date": "03-29",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "259689788054044672": {
+      "userId": "259689788054044672",
+      "displayName": "Rawoko",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "428619448426168322": {
+      "userId": "428619448426168322",
+      "displayName": "Юлия",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "1432408900333732028": {
+      "userId": "1432408900333732028",
+      "displayName": "Mихаил",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "826373378104492054": {
+      "userId": "826373378104492054",
+      "displayName": "Анастасия",
+      "date": "02-20",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "245184035351953409": {
+      "userId": "245184035351953409",
+      "displayName": "Владимир",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-06T18:19:23.428Z"
+    },
+    "323833817175556106": {
+      "userId": "323833817175556106",
+      "displayName": "Алексей",
+      "date": "09-25",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-07T14:43:50.958Z"
+    },
+    "332855033228165120": {
+      "userId": "332855033228165120",
+      "displayName": "Дарья",
+      "date": "11-02",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-07T14:44:14.981Z"
+    },
+    "1343075091956629598": {
+      "userId": "1343075091956629598",
+      "displayName": "Миша 18",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-10T03:17:36.145Z"
+    },
+    "827209221279055892": {
+      "userId": "827209221279055892",
+      "displayName": "Кирилл",
+      "date": "07-18",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-11T09:48:04.325Z",
+      "lastCongratulatedYear": "2026",
+      "congratulatedAt": "2026-07-17T21:45:30.710Z"
+    },
+    "996049951228440659": {
+      "userId": "996049951228440659",
+      "displayName": "back2ming",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-18T11:19:19.169Z"
+    },
+    "243035937452326912": {
+      "userId": "243035937452326912",
+      "displayName": "Юра",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-19T05:06:47.383Z"
+    },
+    "831971123406438401": {
+      "userId": "831971123406438401",
+      "displayName": "Павел",
+      "date": "12-25",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-20T17:26:18.248Z"
+    },
+    "1423298485880360971": {
+      "userId": "1423298485880360971",
+      "displayName": "Андрей",
+      "date": "01-18",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-20T18:17:15.538Z"
+    },
+    "242954367806865418": {
+      "userId": "242954367806865418",
+      "displayName": "Анастасия",
+      "date": "09-01",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-21T11:03:10.845Z",
+      "lastCongratulatedYear": "2026",
+      "congratulatedAt": "2026-08-31T21:50:33.462Z"
+    },
+    "1276772572846887026": {
+      "userId": "1276772572846887026",
+      "displayName": "Вячеслав",
+      "date": "07-22",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-21T16:29:46.612Z",
+      "lastCongratulatedYear": "2026",
+      "congratulatedAt": "2026-07-21T21:06:45.643Z"
+    },
+    "523536282287341568": {
+      "userId": "523536282287341568",
+      "displayName": "DeMoN",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-23T15:18:59.133Z"
+    },
+    "1525261997250318358": {
+      "userId": "1525261997250318358",
+      "displayName": "planovai",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-23T19:53:04.272Z"
+    },
+    "398381599848136704": {
+      "userId": "398381599848136704",
+      "displayName": "Полина",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-24T16:00:51.590Z"
+    },
+    "1486306394406916306": {
+      "userId": "1486306394406916306",
+      "displayName": "Данил",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-07-31T17:28:06.766Z"
+    },
+    "349537444959354899": {
+      "userId": "349537444959354899",
+      "displayName": "Max | Максим",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-08-03T08:46:13.439Z"
+    },
+    "756540937102164099": {
+      "userId": "756540937102164099",
+      "displayName": "Алексей",
+      "date": "04-28",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-08-04T01:57:30.356Z"
+    },
+    "425607868847226881": {
+      "userId": "425607868847226881",
+      "displayName": "Дмитрий",
+      "date": "08-31",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-08-12T09:36:53.335Z",
+      "lastCongratulatedYear": "2026",
+      "congratulatedAt": "2026-08-30T21:50:33.376Z"
+    },
+    "224126438989758465": {
+      "userId": "224126438989758465",
+      "displayName": "Franki | Влад",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-08-12T16:44:17.488Z"
+    },
+    "786291648702185562": {
+      "userId": "786291648702185562",
+      "displayName": "Tireon | Вова",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-08-14T03:54:41.156Z"
+    },
+    "1394588811861692446": {
+      "userId": "1394588811861692446",
+      "displayName": "Лада",
+      "date": "04-25",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-08-14T16:17:53.389Z"
+    },
+    "745961219789422623": {
+      "userId": "745961219789422623",
+      "displayName": "Вика",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-08-17T22:42:09.339Z"
+    },
+    "502550509643890707": {
+      "userId": "502550509643890707",
+      "displayName": "Дмитрий",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-08-18T17:36:43.668Z"
+    },
+    "495197554225577985": {
+      "userId": "495197554225577985",
+      "displayName": "Мах",
+      "date": "",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-08-30T06:21:15.699Z"
+    },
+    "1548607499253321738": {
+      "userId": "1548607499253321738",
+      "displayName": "Дмитрий",
+      "date": "04-27",
+      "updatedAt": "2026-09-13T10:37:15.798Z",
+      "createdAt": "2026-09-13T09:55:57.753Z"
+    }
+  },
+  "birthdaySettings": {
+    "channelId": "1497286919929729177",
+    "messageTemplate": "С днем рождения, {user}! \r\nПусть этот день будет теплым, легким и по-настоящему твоим. \r\nЖелаем крепкого здоровья, удачи во всех делах, ярких побед и людей рядом, с которыми спокойно и хорошо.\r\n\r\nПусть впереди будет больше радостных моментов, уверенности в себе и причин улыбаться.",
+    "messageTemplates": [
+      "С днем рождения, {user}! \r\nПусть этот день будет теплым, легким и по-настоящему твоим. \r\nЖелаем крепкого здоровья, удачи во всех делах, ярких побед и людей рядом, с которыми спокойно и хорошо.\r\n\r\nПусть впереди будет больше радостных моментов, уверенности в себе и причин улыбаться.",
+      "С днем рождения, {user}!\r\n\r\nПусть этот день будет теплым, легким и по-настоящему твоим.\r\nЖелаем крепкого здоровья, удачи во всех делах, ярких побед\r\nи людей рядом, с которыми спокойно и хорошо.\r\n\r\nПусть впереди будет больше радостных моментов,\r\nуверенности в себе и причин улыбаться.",
+      "С днем рождения, {user}!\r\n\r\nЖелаем, чтобы этот год принес много хороших перемен,\r\nспокойных дней и сильных побед.\r\nПусть рядом будут люди, которые ценят, поддерживают\r\nи искренне радуются твоим успехам.\r\n\r\nПусть все важные цели становятся ближе,\r\nа каждый новый день дает повод двигаться вперед.",
+      "{user}, с днем рождения!\r\n\r\nПусть сегодня будет день без лишней суеты,\r\nс хорошим настроением и приятными словами.\r\nЖелаем здоровья, внутреннего спокойствия,\r\nудачи и уверенности в каждом решении.\r\n\r\nПусть жизнь чаще радует неожиданными приятными моментами\r\nи хорошими людьми рядом.",
+      "С днем рождения, {user}!\r\n\r\nЖелаем тебе сил, терпения и вдохновения\r\nна все, что действительно важно.\r\nПусть планы не ломаются, мечты не откладываются,\r\nа удача появляется именно тогда, когда она нужна.\r\n\r\nПусть этот год будет спокойнее, ярче\r\nи успешнее прошлого.",
+      "{user}, поздравляем с днем рождения!\r\n\r\nПусть в жизни будет больше тепла,\r\nчестных людей и моментов, которые хочется запомнить.\r\nЖелаем уверенности в себе, стабильности,\r\nхороших новостей и побед без лишней нервотрепки.\r\n\r\nПусть рядом всегда будут те,\r\nс кем легко быть собой.",
+      "С днем рождения, {user}!\r\n\r\nПусть сегодня и каждый следующий день приносят ощущение,\r\nчто все идет в правильную сторону.\r\nЖелаем крепкого здоровья, энергии, удачи,\r\nфинансового роста и спокойствия внутри.\r\n\r\nПусть желания постепенно становятся планами,\r\nа планы - результатами.",
+      "{user}, с праздником!\r\n\r\nЖелаем, чтобы этот день запомнился теплом,\r\nулыбками и приятными словами.\r\nПусть впереди будет много возможностей,\r\nярких событий, надежных людей и моментов, которые дают силы.\r\n\r\nПусть все плохое остается позади,\r\nа хорошего становится больше.",
+      "С днем рождения, {user}!\r\n\r\nЖелаем тебе уверенно идти своим путем,\r\nне терять веру в себя и чаще получать то, к чему стремишься.\r\nПусть рядом будут люди, которые не тянут вниз,\r\nа помогают становиться сильнее.\r\n\r\nПусть этот год принесет больше радости,\r\nспокойствия и красивых побед.",
+      "{user}, с днем рождения!\r\n\r\nПусть жизнь будет щедрой на хорошие встречи,\r\nудачные решения и приятные новости.\r\nЖелаем здоровья, стабильности, настоящего счастья\r\nи сил на все, что хочется построить.\r\n\r\nПусть каждый день дает хотя бы одну причину улыбнуться.",
+      "С днем рождения, {user}!\r\n\r\nПусть сегодняшний день станет началом удачного,\r\nяркого и спокойного года.\r\nЖелаем, чтобы в жизни было больше света,\r\nменьше лишней суеты и больше моментов,\r\nза которые правда хочется сказать “все не зря”.\r\n\r\nПусть рядом будут свои люди,\r\nа впереди - только достойные цели."
+    ]
+  },
+  "familyWelcomeSettings": {
+    "channelId": "1524064000063705088",
+    "birthdaysChannelId": "1524064475584532490",
+    "messageTemplate": "Рады видеть тебя, {user}!\r\n\r\n**Ник на сервере**\r\nПоставь ник по форме:\r\n`Имя в игре | Реальное имя`\r\nПример: `Yuu | Алексей`\r\n\r\n**День рождения**\r\nНапиши день и месяц рождения в канале {birthdaysChannel}.\r\nПример: `25.09`"
+  },
+  "nextGiveawayNumber": 14,
+  "giveaways": {
+    "1": {
+      "id": "1",
+      "guildId": "1304852339546656778",
+      "channelId": "1523395848774352896",
+      "messageId": "1523396045977948200",
+      "creatorId": "323833817175556106",
+      "prize": "100000 пиздюлей",
+      "conditions": "ничего не делать",
+      "endsAt": "2026-07-05T18:33:00.167Z",
+      "participants": [
+        "323833817175556106"
+      ],
+      "status": "finished",
+      "createdAt": "2026-07-05T18:32:01.893Z",
+      "updatedAt": "2026-07-05T18:33:00.182Z",
+      "winnerId": "323833817175556106",
+      "finishedAt": "2026-07-05T18:33:00.181Z"
+    },
+    "3": {
+      "id": "3",
+      "guildId": "1304852339546656778",
+      "channelId": "1523395848774352896",
+      "messageId": "1524339544055615498",
+      "creatorId": "323833817175556106",
+      "prize": "123",
+      "conditions": "123",
+      "endsAt": "2026-07-08T09:02:07.146Z",
+      "participants": [
+        "323833817175556106",
+        "332855033228165120"
+      ],
+      "status": "finished",
+      "createdAt": "2026-07-08T09:01:07.921Z",
+      "updatedAt": "2026-07-08T09:02:07.157Z",
+      "winnerId": "332855033228165120",
+      "finishedAt": "2026-07-08T09:02:07.152Z"
+    },
+    "4": {
+      "id": "4",
+      "guildId": "1304852339546656778",
+      "channelId": "1523395848774352896",
+      "messageId": "1524399442801852426",
+      "creatorId": "323833817175556106",
+      "prize": "100к",
+      "conditions": "Нажать на кнопку участия",
+      "endsAt": "2026-07-08T13:59:08.070Z",
+      "participants": [
+        "332855033228165120",
+        "323833817175556106",
+        "412560048066265088",
+        "1148189572317073429",
+        "366463295399395329"
+      ],
+      "status": "finished",
+      "createdAt": "2026-07-08T12:59:08.949Z",
+      "updatedAt": "2026-07-08T13:59:08.087Z",
+      "winnerId": "332855033228165120",
+      "finishedAt": "2026-07-08T13:59:08.082Z"
+    },
+    "5": {
+      "id": "5",
+      "guildId": "1304852339546656778",
+      "channelId": "1523395848774352896",
+      "messageId": "1526155438876397639",
+      "creatorId": "323833817175556106",
+      "prize": "100к",
+      "conditions": "Нажать на кнопку участия",
+      "endsAt": "2026-07-13T21:16:50.947Z",
+      "participants": [
+        "323833817175556106",
+        "366463295399395329",
+        "1148189572317073429",
+        "405967298310963211",
+        "826373378104492054",
+        "412560048066265088",
+        "332855033228165120"
+      ],
+      "status": "finished",
+      "createdAt": "2026-07-13T09:16:53.226Z",
+      "updatedAt": "2026-07-13T21:16:50.981Z",
+      "winnerId": "405967298310963211",
+      "finishedAt": "2026-07-13T21:16:50.973Z"
+    },
+    "7": {
+      "id": "7",
+      "guildId": "1304852339546656778",
+      "channelId": "1523395848774352896",
+      "messageId": "1527400246479687781",
+      "creatorId": "323833817175556106",
+      "prize": "200к(2 победителя по 100к)",
+      "conditions": "Нажать на кнопку участия",
+      "endsAt": "2026-07-17T07:43:16.738Z",
+      "winnerCount": 2,
+      "participants": [
+        "323833817175556106",
+        "1148189572317073429",
+        "366463295399395329",
+        "332855033228165120"
+      ],
+      "status": "finished",
+      "createdAt": "2026-07-16T19:43:18.541Z",
+      "updatedAt": "2026-07-17T07:43:16.749Z",
+      "winnerId": "1148189572317073429",
+      "winnerIds": [
+        "1148189572317073429",
+        "332855033228165120"
+      ],
+      "finishedAt": "2026-07-17T07:43:16.743Z"
+    },
+    "8": {
+      "id": "8",
+      "guildId": "1304852339546656778",
+      "channelId": "1523395848774352896",
+      "messageId": "1529115551245406278",
+      "creatorId": "323833817175556106",
+      "prize": "100к игровой валюты",
+      "conditions": "Нажать на кнопку участия",
+      "endsAt": "2026-07-21T19:19:17.086Z",
+      "winnerCount": 1,
+      "participants": [
+        "323833817175556106",
+        "412560048066265088",
+        "332855033228165120",
+        "1148189572317073429",
+        "366463295399395329",
+        "917054819301199934",
+        "1423298485880360971"
+      ],
+      "status": "finished",
+      "createdAt": "2026-07-21T13:19:20.049Z",
+      "updatedAt": "2026-07-21T19:19:17.122Z",
+      "winnerId": "412560048066265088",
+      "winnerIds": [
+        "412560048066265088"
+      ],
+      "finishedAt": "2026-07-21T19:19:17.115Z"
+    },
+    "9": {
+      "id": "9",
+      "guildId": "1304852339546656778",
+      "channelId": "1523395848774352896",
+      "messageId": "1529882263909699695",
+      "creatorId": "323833817175556106",
+      "prize": "100к игровой валюты",
+      "conditions": "Нажать на кнопку участия",
+      "endsAt": "2026-07-24T09:05:55.953Z",
+      "winnerCount": 1,
+      "participants": [
+        "323833817175556106",
+        "412560048066265088",
+        "332855033228165120",
+        "1276772572846887026",
+        "502550509643890707",
+        "826373378104492054",
+        "523536282287341568",
+        "917054819301199934",
+        "1148189572317073429",
+        "831971123406438401",
+        "1028591631286415371"
+      ],
+      "status": "finished",
+      "createdAt": "2026-07-23T16:05:58.286Z",
+      "updatedAt": "2026-07-24T09:05:55.987Z",
+      "winnerId": "332855033228165120",
+      "winnerIds": [
+        "332855033228165120"
+      ],
+      "finishedAt": "2026-07-24T09:05:55.973Z"
+    },
+    "10": {
+      "id": "10",
+      "guildId": "1304852339546656778",
+      "channelId": "1523395848774352896",
+      "messageId": "1543556671702437938",
+      "creatorId": "323833817175556106",
+      "prize": "150к(по 50к)",
+      "conditions": "нажать кнопку участия",
+      "endsAt": "2026-08-30T12:42:31.669Z",
+      "winnerCount": 3,
+      "proofRequired": false,
+      "proofSubmissions": {},
+      "participants": [
+        "323833817175556106",
+        "366463295399395329",
+        "786291648702185562",
+        "523536282287341568",
+        "332855033228165120",
+        "502550509643890707",
+        "1276772572846887026",
+        "1394588811861692446",
+        "826373378104492054"
+      ],
+      "status": "finished",
+      "createdAt": "2026-08-30T09:42:33.721Z",
+      "updatedAt": "2026-08-30T12:42:31.684Z",
+      "winnerId": "826373378104492054",
+      "winnerIds": [
+        "826373378104492054",
+        "332855033228165120",
+        "786291648702185562"
+      ],
+      "finishedAt": "2026-08-30T12:42:31.678Z"
+    },
+    "11": {
+      "id": "11",
+      "guildId": "1304852339546656778",
+      "channelId": "1523395848774352896",
+      "messageId": "1543925142185574460",
+      "creatorId": "332855033228165120",
+      "prize": "100к",
+      "conditions": "нажать кнопку",
+      "endsAt": "2026-08-31T12:06:40.509Z",
+      "winnerCount": 1,
+      "proofRequired": false,
+      "proofSubmissions": {},
+      "participants": [
+        "332855033228165120",
+        "745961219789422623",
+        "523536282287341568",
+        "323833817175556106",
+        "242954367806865418",
+        "532026721189232641",
+        "1394588811861692446",
+        "786291648702185562",
+        "1276772572846887026",
+        "756540937102164099",
+        "831971123406438401",
+        "826373378104492054"
+      ],
+      "status": "finished",
+      "createdAt": "2026-08-31T10:06:43.087Z",
+      "updatedAt": "2026-08-31T12:06:40.521Z",
+      "winnerId": "323833817175556106",
+      "winnerIds": [
+        "323833817175556106"
+      ],
+      "finishedAt": "2026-08-31T12:06:40.517Z"
+    },
+    "12": {
+      "id": "12",
+      "guildId": "1304852339546656778",
+      "channelId": "1523395848774352896",
+      "messageId": "1544309703293542431",
+      "creatorId": "332855033228165120",
+      "prize": "150к по 50к",
+      "conditions": "нажать кнопку",
+      "endsAt": "2026-09-01T13:34:45.698Z",
+      "winnerCount": 3,
+      "proofRequired": false,
+      "proofSubmissions": {},
+      "participants": [
+        "323833817175556106",
+        "745961219789422623",
+        "412560048066265088",
+        "523536282287341568",
+        "831971123406438401",
+        "242954367806865418",
+        "1276772572846887026",
+        "495197554225577985",
+        "826373378104492054"
+      ],
+      "status": "finished",
+      "createdAt": "2026-09-01T11:34:48.134Z",
+      "updatedAt": "2026-09-01T13:34:45.711Z",
+      "winnerId": "826373378104492054",
+      "winnerIds": [
+        "826373378104492054",
+        "1276772572846887026",
+        "523536282287341568"
+      ],
+      "finishedAt": "2026-09-01T13:34:45.706Z"
+    },
+    "13": {
+      "id": "13",
+      "guildId": "1304852339546656778",
+      "channelId": "1523395848774352896",
+      "messageId": "1544712536409120839",
+      "creatorId": "332855033228165120",
+      "prize": "100к",
+      "conditions": "нажать кнопк",
+      "endsAt": "2026-09-02T15:15:28.690Z",
+      "winnerCount": 2,
+      "proofRequired": false,
+      "proofSubmissions": {},
+      "participants": [
+        "323833817175556106",
+        "523536282287341568",
+        "786291648702185562",
+        "412560048066265088",
+        "1394588811861692446",
+        "1276772572846887026"
+      ],
+      "status": "finished",
+      "createdAt": "2026-09-02T14:15:31.380Z",
+      "updatedAt": "2026-09-02T15:15:28.705Z",
+      "winnerId": "412560048066265088",
+      "winnerIds": [
+        "412560048066265088",
+        "323833817175556106"
+      ],
+      "finishedAt": "2026-09-02T15:15:28.700Z"
+    }
+  },
+  "nextEventNumber": 2,
+  "events": {
+    "1": {
+      "id": "1",
+      "guildId": "1304852339546656778",
+      "channelId": "1524569636845260880",
+      "messageId": "1524569806089490592",
+      "creatorId": "323833817175556106",
+      "title": "ночное обновление бота",
+      "description": "ну крч опять ночью бота делаю , как всегда....",
+      "reward": "",
+      "startsAt": "2026-07-09T00:17:05.984Z",
+      "participantLimit": 0,
+      "participants": [
+        "323833817175556106"
+      ],
+      "status": "finished",
+      "createdAt": "2026-07-09T00:16:07.584Z",
+      "updatedAt": "2026-07-09T00:42:42.338Z",
+      "closedAt": "2026-07-09T00:17:05.995Z",
+      "resultText": "победа бота",
+      "winnerId": "323833817175556106",
+      "resultBy": "323833817175556106",
+      "resultAt": "2026-07-09T00:42:42.336Z"
+    }
+  },
+  "nextReactionRolePanelNumber": 9,
+  "reactionRolePanels": {
+    "1": {
+      "id": "1",
+      "guildId": "1304852339546656778",
+      "channelId": "1526888934985175070",
+      "messageId": "1531612744833564783",
+      "title": "Выбери игры, в которые играешь",
+      "description": "",
+      "items": [
+        {
+          "emoji": "<:Phasmophobia_Logo:1371469369686753342>",
+          "emojiKey": "custom:1371469369686753342",
+          "roleId": "1366778928508829886",
+          "label": "Phasmophobia <:grand_theft_auto_v_logo_gta_5___:1371469407561449563> <@&1371465865337376779> GTA <:game_csgo:1371470201241075735> <@&1368603386668384256> CS <:cryinglaughing:1371469899964350549> @R.E.P.O R.E.P.O",
+          "roleName": "Phasmophobia"
+        }
+      ],
+      "createdBy": "323833817175556106",
+      "createdAt": "2026-07-28T10:42:01.158Z",
+      "updatedAt": "2026-07-28T10:42:01.158Z"
+    },
+    "2": {
+      "id": "2",
+      "guildId": "1304852339546656778",
+      "channelId": "1526888934985175070",
+      "messageId": "1531614299586564117",
+      "title": "Выбери игры, в которые играешь",
+      "description": "",
+      "items": [
+        {
+          "emoji": "<:grand_theft_auto_v_logo_gta_5___:1371469407561449563>",
+          "emojiKey": "custom:1371469407561449563",
+          "roleId": "1371465865337376779",
+          "label": "GTA",
+          "roleName": "GTA"
+        },
+        {
+          "emoji": "<:game_csgo:1371470201241075735>",
+          "emojiKey": "custom:1371470201241075735",
+          "roleId": "1368603386668384256",
+          "label": "CS",
+          "roleName": "CS"
+        },
+        {
+          "emoji": "<:Phasmophobia_Logo:1371469369686753342>",
+          "emojiKey": "custom:1371469369686753342",
+          "roleId": "1366778928508829886",
+          "label": "Phasmophobia <:cryinglaughing:1371469899964350549> @R.E.P.O R.E.P.O",
+          "roleName": "Phasmophobia"
+        }
+      ],
+      "createdBy": "323833817175556106",
+      "createdAt": "2026-07-28T10:48:13.168Z",
+      "updatedAt": "2026-07-28T10:48:13.168Z"
+    },
+    "3": {
+      "id": "3",
+      "guildId": "1304852339546656778",
+      "channelId": "1526888934985175070",
+      "messageId": "1531615333700468808",
+      "title": "Выбери игры, в которые играешь",
+      "description": "",
+      "items": [
+        {
+          "emoji": "<:grand_theft_auto_v_logo_gta_5___:1371469407561449563>",
+          "emojiKey": "custom:1371469407561449563",
+          "roleId": "1371465865337376779",
+          "label": "<@&1371465865337376779>",
+          "roleName": "GTA"
+        },
+        {
+          "emoji": "<:game_csgo:1371470201241075735>",
+          "emojiKey": "custom:1371470201241075735",
+          "roleId": "1368603386668384256",
+          "label": "<@&1368603386668384256>",
+          "roleName": "CS"
+        },
+        {
+          "emoji": "<:Phasmophobia_Logo:1371469369686753342>",
+          "emojiKey": "custom:1371469369686753342",
+          "roleId": "1366778928508829886",
+          "label": "<:cryinglaughing:1371469899964350549> @R.E.P.O",
+          "roleName": "Phasmophobia"
+        }
+      ],
+      "createdBy": "323833817175556106",
+      "createdAt": "2026-07-28T10:52:19.832Z",
+      "updatedAt": "2026-07-28T10:52:19.832Z"
+    },
+    "4": {
+      "id": "4",
+      "guildId": "1304852339546656778",
+      "channelId": "1526888934985175070",
+      "messageId": "1531618013458206871",
+      "title": "Выбери игры, в которые играешь",
+      "description": "",
+      "items": [
+        {
+          "emoji": "<:game_csgo:1371470201241075735>",
+          "emojiKey": "custom:1371470201241075735",
+          "roleId": "1371465865337376779",
+          "label": "GTA",
+          "roleName": "GTA"
+        },
+        {
+          "emoji": "<:grand_theft_auto_v_logo_gta_5___:1371469407561449563>",
+          "emojiKey": "custom:1371469407561449563",
+          "roleId": "1368603386668384256",
+          "label": "CS",
+          "roleName": "CS"
+        },
+        {
+          "emoji": "<:Phasmophobia_Logo:1371469369686753342>",
+          "emojiKey": "custom:1371469369686753342",
+          "roleId": "1366778928508829886",
+          "label": "Phasmophobia",
+          "roleName": "Phasmophobia"
+        },
+        {
+          "emoji": "<:cryinglaughing:1371469899964350549>",
+          "emojiKey": "custom:1371469899964350549",
+          "roleId": "1366785017098797176",
+          "label": "R.E.P.O",
+          "roleName": "R.E.P.О"
+        }
+      ],
+      "createdBy": "323833817175556106",
+      "createdAt": "2026-07-28T11:02:59.373Z",
+      "updatedAt": "2026-07-28T11:02:59.373Z"
+    },
+    "5": {
+      "id": "5",
+      "guildId": "1304852339546656778",
+      "channelId": "1526888934985175070",
+      "messageId": "1531619193819238551",
+      "title": "Выбери игры, в которые играешь",
+      "description": "",
+      "items": [
+        {
+          "emoji": "<:game_csgo:1371470201241075735>",
+          "emojiKey": "custom:1371470201241075735",
+          "roleId": "1371465865337376779",
+          "label": "GTA",
+          "roleName": "GTA"
+        },
+        {
+          "emoji": "<:grand_theft_auto_v_logo_gta_5___:1371469407561449563>",
+          "emojiKey": "custom:1371469407561449563",
+          "roleId": "1368603386668384256",
+          "label": "CS",
+          "roleName": "CS"
+        },
+        {
+          "emoji": "<:Phasmophobia_Logo:1371469369686753342>",
+          "emojiKey": "custom:1371469369686753342",
+          "roleId": "1366778928508829886",
+          "label": "Phasmophobia",
+          "roleName": "Phasmophobia"
+        },
+        {
+          "emoji": "<:cryinglaughing:1371469899964350549>",
+          "emojiKey": "custom:1371469899964350549",
+          "roleId": "1366785017098797176",
+          "label": "R.E.P.O",
+          "roleName": "R.E.P.О"
+        }
+      ],
+      "createdBy": "323833817175556106",
+      "createdAt": "2026-07-28T11:07:40.611Z",
+      "updatedAt": "2026-07-28T11:07:40.611Z"
+    },
+    "6": {
+      "id": "6",
+      "guildId": "1304852339546656778",
+      "channelId": "1526888934985175070",
+      "messageId": "1531620619639328792",
+      "title": "Выбери игры, в которые играешь",
+      "description": "",
+      "items": [
+        {
+          "emoji": "<:grand_theft_auto_v_logo_gta_5___:1371469407561449563>",
+          "emojiKey": "custom:1371469407561449563",
+          "roleId": "1371465865337376779",
+          "label": "GTA",
+          "roleName": "GTA"
+        },
+        {
+          "emoji": "<:game_csgo:1371470201241075735>",
+          "emojiKey": "custom:1371470201241075735",
+          "roleId": "1368603386668384256",
+          "label": "CS",
+          "roleName": "CS"
+        },
+        {
+          "emoji": "<:Phasmophobia_Logo:1371469369686753342>",
+          "emojiKey": "custom:1371469369686753342",
+          "roleId": "1366778928508829886",
+          "label": "Phasmophobia",
+          "roleName": "Phasmophobia"
+        },
+        {
+          "emoji": "<:cryinglaughing:1371469899964350549>",
+          "emojiKey": "custom:1371469899964350549",
+          "roleId": "1366785017098797176",
+          "label": "R.E.P.O",
+          "roleName": "R.E.P.О"
+        }
+      ],
+      "createdBy": "323833817175556106",
+      "createdAt": "2026-07-28T11:13:20.810Z",
+      "updatedAt": "2026-07-28T11:13:20.810Z"
+    },
+    "7": {
+      "id": "7",
+      "guildId": "1304852339546656778",
+      "channelId": "1359259012553506827",
+      "messageId": "1531620984493182997",
+      "title": "Выбери игры, в которые играешь",
+      "description": "",
+      "items": [
+        {
+          "emoji": "<:grand_theft_auto_v_logo_gta_5___:1371469407561449563>",
+          "emojiKey": "custom:1371469407561449563",
+          "roleId": "1371465865337376779",
+          "label": "GTA",
+          "roleName": "GTA"
+        },
+        {
+          "emoji": "<:game_csgo:1371470201241075735>",
+          "emojiKey": "custom:1371470201241075735",
+          "roleId": "1368603386668384256",
+          "label": "CS",
+          "roleName": "CS"
+        },
+        {
+          "emoji": "<:Phasmophobia_Logo:1371469369686753342>",
+          "emojiKey": "custom:1371469369686753342",
+          "roleId": "1366778928508829886",
+          "label": "Phasmophobia",
+          "roleName": "Phasmophobia"
+        },
+        {
+          "emoji": "<:cryinglaughing:1371469899964350549>",
+          "emojiKey": "custom:1371469899964350549",
+          "roleId": "1366785017098797176",
+          "label": "R.E.P.O",
+          "roleName": "R.E.P.О"
+        }
+      ],
+      "createdBy": "323833817175556106",
+      "createdAt": "2026-07-28T11:14:48.475Z",
+      "updatedAt": "2026-07-28T11:14:48.475Z"
+    },
+    "8": {
+      "id": "8",
+      "guildId": "1304852339546656778",
+      "channelId": "1359259012553506827",
+      "messageId": "1547204999728078950",
+      "title": "Выбери игры, в которые играешь",
+      "description": "",
+      "items": [
+        {
+          "emoji": "<:grand_theft_auto_v_logo_gta_5___:1371469407561449563>",
+          "emojiKey": "custom:1371469407561449563",
+          "roleId": "1371465865337376779",
+          "label": "GTA",
+          "roleName": "GTA"
+        },
+        {
+          "emoji": "<:game_csgo:1371470201241075735>",
+          "emojiKey": "custom:1371470201241075735",
+          "roleId": "1368603386668384256",
+          "label": "CS",
+          "roleName": "CS"
+        },
+        {
+          "emoji": "<:Phasmophobia_Logo:1371469369686753342>",
+          "emojiKey": "custom:1371469369686753342",
+          "roleId": "1366778928508829886",
+          "label": "Phasmophobia",
+          "roleName": "Phasmophobia"
+        },
+        {
+          "emoji": "<:cryinglaughing:1371469899964350549>",
+          "emojiKey": "custom:1371469899964350549",
+          "roleId": "1366785017098797176",
+          "label": "R.E.P.O",
+          "roleName": "R.E.P.О"
+        }
+      ],
+      "createdBy": "323833817175556106",
+      "createdAt": "2026-09-09T11:19:38.657Z",
+      "updatedAt": "2026-09-09T11:19:38.657Z"
+    }
+  },
+  "systemDashboard": {
+    "channelId": "1526888934985175070",
+    "messageId": "1533845398848798913",
+    "updatedAt": "2026-09-13T10:52:26.554Z",
+    "status": "online"
+  }
+}

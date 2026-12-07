@@ -1,0 +1,47 @@
+{
+  "users": [
+    {
+      "id": "1811108d-154a-4c59-a7b2-133b8c8c0d1a",
+      "login": "teiker",
+      "name": "Teiker",
+      "passwordHash": "72350cb6b7db18e592181ae8a6eac3a733781e22e4b5f970ce07236b000eb831",
+      "salt": "5f271a8b6041bf1470270923e466840a",
+      "owner": true,
+      "active": true,
+      "permissions": [
+        "bot",
+        "settings",
+        "family",
+        "profiles",
+        "welcome",
+        "birthdays",
+        "database",
+        "logs",
+        "users"
+      ],
+      "createdAt": "2026-07-07T22:54:26.671Z",
+      "updatedAt": "2026-07-07T23:59:45.928Z"
+    },
+    {
+      "id": "bb9f8f67-a58b-4e9a-899a-382eec5ef63d",
+      "login": "ines",
+      "name": "Ines",
+      "passwordHash": "e924073dd6e877125714606cdda8215127bad6bf9bd606392026d0a2d6bc3bfc",
+      "salt": "d5e1acc7430e29aecf8bc323fe5d9c42",
+      "owner": false,
+      "active": true,
+      "permissions": [
+        "family",
+        "profiles",
+        "welcome",
+        "birthdays",
+        "announce",
+        "database",
+        "logs",
+        "users"
+      ],
+      "createdAt": "2026-07-07T23:51:56.593Z",
+      "updatedAt": "2026-07-21T12:27:20.512Z"
+    }
+  ]
+}
